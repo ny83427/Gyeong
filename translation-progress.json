@@ -1,0 +1,629 @@
+{
+  "source_repository": "ny83427/jing",
+  "source_commit": "ceb5031b65a84ab3053a5be07cbebeaf00da4d53",
+  "next_chapter": "014",
+  "scope": "000–086 and 099; appendices excluded",
+  "chapters": [
+    {
+      "id": "000",
+      "source": "000-序章-出土.md",
+      "source_sha256": "c4ce2be594e69e3ca70efcb203eed85ffa0fb00fd62131b045b5be780caef0ca",
+      "translation": "text/000-서장-출토.md",
+      "status": "existing_needs_source_review"
+    },
+    {
+      "id": "001",
+      "source": "001-卷01-章01-出虚恭.md",
+      "source_sha256": "d7c60fdc8fe23112bdf7c0262bd414388ca65cf8625b6dd71be4e9ef2696049e",
+      "translation": "text/001-제1장-헛볼일.md",
+      "status": "existing_needs_source_review"
+    },
+    {
+      "id": "002",
+      "source": "002-卷01-章02-王舍城.md",
+      "source_sha256": "3b1c4732507d5524f9fbd29267cd18536e4dd8815fb3a067c29df61d5b1b4f71",
+      "translation": "text/002-제2장-왕사성.md",
+      "status": "existing_needs_source_review"
+    },
+    {
+      "id": "003",
+      "source": "003-卷01-章03-泰西封.md",
+      "source_sha256": "747b1e68d672fab4065038cdc9626066d7bdf9ec90ef814baddc4eb532977fc6",
+      "translation": "text/003-제3장-크테시폰.md",
+      "status": "existing_needs_source_review"
+    },
+    {
+      "id": "004",
+      "source": "004-卷01-章04-回马枪.md",
+      "source_sha256": "ee762ea74d7c0c2d957cc39affb12b594a30e1947c0e521245ae7bd584697071",
+      "translation": "text/004-제4장-회마창.md",
+      "status": "existing_needs_source_review"
+    },
+    {
+      "id": "005",
+      "source": "005-卷02-章05-井陉道.md",
+      "source_sha256": "3f9d825c4928134edda221006485da136c1f4996b1384d06e5e34b63a6602208",
+      "translation": "text/005-제5장-정형도.md",
+      "status": "existing_needs_source_review"
+    },
+    {
+      "id": "006",
+      "source": "006-卷02-章06-安息香.md",
+      "source_sha256": "0b6dc41a7c190924687a7249ba9b1cc48adb14bdca6549a492c80e02d775968b",
+      "translation": "text/006-제6장-안식향.md",
+      "status": "existing_needs_source_review"
+    },
+    {
+      "id": "007",
+      "source": "007-卷02-章07-军中乐.md",
+      "source_sha256": "0edcae3d60e914fc022906cafa7658b766aa99a46c7f2344ae70c027a6fd2fb4",
+      "translation": "text/007-제7장-군중악.md",
+      "status": "existing_needs_source_review"
+    },
+    {
+      "id": "008",
+      "source": "008-卷02-章08-杜德.md",
+      "source_sha256": "4b9f41340c8f83455143d6bb30d6d59dc1328ac19f3bd52f0107b7b9ad03f87e",
+      "translation": "text/008-제8장-두덕.md",
+      "status": "existing_needs_source_review"
+    },
+    {
+      "id": "009",
+      "source": "009-卷03-章09-阿姆河.md",
+      "source_sha256": "ef7e4b9d5b728bb88a41082903a2e7b4a9530571e32fc87b9fe9f35d315af594",
+      "translation": "text/009-제9장-아무강.md",
+      "status": "existing_needs_source_review"
+    },
+    {
+      "id": "010",
+      "source": "010-卷03-章10-木十字.md",
+      "source_sha256": "60c31a9a7c5a55dadc574087eeb4080daa55f7e5c3eb49090743321eb9200ad9",
+      "translation": "text/010-제10장-나무-십자가.md",
+      "status": "existing_needs_source_review"
+    },
+    {
+      "id": "011",
+      "source": "011-卷03-章11-阿哈德.md",
+      "source_sha256": "c5537a68adc1810fbfa6a1a961b46a79c362d00c5c00b66cee189ee41f23abc5",
+      "translation": "text/011-제11장-아하드.md",
+      "status": "existing_needs_source_review"
+    },
+    {
+      "id": "012",
+      "source": "012-卷03-章12-唐人字.md",
+      "source_sha256": "161194756897ce695ea0c4a5349802d79083b8d9a65abff15faed5cd220973d7",
+      "translation": "text/012-제12장-당나라-글자.md",
+      "status": "existing_needs_source_review"
+    },
+    {
+      "id": "013",
+      "source": "013-卷03-章13-油碟灯.md",
+      "source_sha256": "a619e17a6e15ed6a12da32db087a281c295eb0f393ddc6a8d17d6ba54441ce53",
+      "translation": "text/013-제13장-기름접시-등잔.md",
+      "status": "translated_draft"
+    },
+    {
+      "id": "014",
+      "source": "014-卷04-章14-清渠.md",
+      "source_sha256": "d8e882ac5292f6e8fd6d230715acee92eedab31f93677ac9a0c8ce6620430f8a",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "015",
+      "source": "015-卷04-章15-一盂水.md",
+      "source_sha256": "e0a407a7b080474861a8396b3795cc443a5b22e97b6edfa1c5932eb0664f499b",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "016",
+      "source": "016-卷04-章16-护教法王.md",
+      "source_sha256": "90131d937a07fac591b94440332a5798c6a90f4c162bb217e7cca366c3fa141d",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "017",
+      "source": "017-卷04-章17-中军帐.md",
+      "source_sha256": "a3ecfe1f8be564cef75466ab63a217f117bb49146e0f22130d5868f0eb9be4c7",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "018",
+      "source": "018-卷04-章18-李嗣业.md",
+      "source_sha256": "3973de30f664a62d1bcdb6b673215f3788fba8a5ab4eb2cedbecac58cd60908b",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "019",
+      "source": "019-卷04-章19-促织.md",
+      "source_sha256": "f13342ce4ab462abe58dc6ded102cd84d26f6074a13ec075556b011870341dc7",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "020",
+      "source": "020-卷04-章20-天街.md",
+      "source_sha256": "795c697b345c4ff2d61cd357384f94f2e82f7f1be0702e366addcab6fe8f1863",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "021",
+      "source": "021-卷05-章21-义宁坊.md",
+      "source_sha256": "b381a43914f808714a7836acc5c1da99224bc336cc8e1e91cdd0a35f66420b5f",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "022",
+      "source": "022-卷05-章22-五十.md",
+      "source_sha256": "95abab6be30d8a8945854503a69935d651339a3562a8a096038ba08df5b4eb7b",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "023",
+      "source": "023-卷05-章23-鞠杖.md",
+      "source_sha256": "3367743080dcd75c1ecc35b1c052fc028d620aa351ddf393ffd6f6c466d7d869",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "024",
+      "source": "024-卷05-章24-紫袈裟.md",
+      "source_sha256": "e24fbd2b144f6820306ce3dd557b2d609d808a5497e3c2749f5943bb00b18ad0",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "025",
+      "source": "025-卷05-章25-哭与笑.md",
+      "source_sha256": "d2bd26e1010691fc1b508f07e94cc8e6f8457715ac9f4adca0003f0c6c7092ac",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "026",
+      "source": "026-卷05-章26-岑参.md",
+      "source_sha256": "9f4ce3df80520daba588c4ddb2c6f6828a6419639de0e8fb8a40d68892e1b985",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "027",
+      "source": "027-卷05-章27-段老七.md",
+      "source_sha256": "5efd4918e56a789dcff3d7a540a273d0adbf1f4ff3611e070da205cdb3a960b2",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "028",
+      "source": "028-卷06-章28-拔阿罗.md",
+      "source_sha256": "ae05dd00ef09e38ca46ebb21332f7693482dbe435cb62d59950e1615c6a4bab3",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "029",
+      "source": "029-卷06-章29-柳珩.md",
+      "source_sha256": "638e4024bcc46c43f7053b08fe6019ab2768423fc77efe8bbc969a2c67747cf3",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "030",
+      "source": "030-卷06-章30-杜环.md",
+      "source_sha256": "57464e0884484089d50b0a3deb36a975a84c9c4b25c4d8b50e7923236a07c51c",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "031",
+      "source": "031-卷06-章31-沙布尔.md",
+      "source_sha256": "ed817b0e03e2dab3a18bccb9d9ad6567d3f7559cc6ca630914892afbb4981c0f",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "032",
+      "source": "032-卷06-章32-手令.md",
+      "source_sha256": "f0fd56310e50e1f0b3b078424dada237d6d7e79482c7a2b32695a4160a391f1f",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "033",
+      "source": "033-卷06-章33-凉粥.md",
+      "source_sha256": "0895944b6b2cf8970568287df7ae0856fa85fd8836bf8d8ad1c807cebcfa5aff",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "034",
+      "source": "034-卷06-章34-浑释之.md",
+      "source_sha256": "c7c373f7b2af78d1d8b332128daf1249531507167a30a282ee06c8c4c5dd5986",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "035",
+      "source": "035-卷06-章35-仆固怀恩.md",
+      "source_sha256": "9252756309c5d8e885477d31444dac8fb2fec24e7168db427dfcad70b2265249",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "036",
+      "source": "036-卷06-章36-单骑.md",
+      "source_sha256": "6879dba028f88aa270e2ec3027ff12f74f94d33c523f0607df69742d1a624b14",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "037",
+      "source": "037-卷07-章37-水与灯.md",
+      "source_sha256": "53f3bd1fb2393a6efceb77b0c27b9fc3cff17d4be85c0117f468884c8e045f3b",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "038",
+      "source": "038-卷07-章38-译经.md",
+      "source_sha256": "5300eeb5759744657ea04df49d1b23474884b10e807c6e2b10d529beff977137",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "039",
+      "source": "039-卷07-章39-重逢.md",
+      "source_sha256": "a86e4404ab4727adf9224c3d013a1f8f8ae5f616ea15e49d59557a855f60bddc",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "040",
+      "source": "040-卷07-章40-来书.md",
+      "source_sha256": "4475840e885f0a6e8acde2edebbe8aec8e822bb6055faae6f0fcc47b3049f64d",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "041",
+      "source": "041-卷07-章41-婚礼.md",
+      "source_sha256": "35b58f65a594751703ef50f6a21e69d3b074fa767a658cf45961d8461625f3fa",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "042",
+      "source": "042-卷07-章42-约南.md",
+      "source_sha256": "8b75e952d7fd63cfeacb322f37f93a39c30fa045cd2244769b675aeebcfb13d2",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "043",
+      "source": "043-卷07-章43-纳尔赛.md",
+      "source_sha256": "f7fb90fc1385415d502966962482578385c7b0cffd6dec453d3e39b429dfe942",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "044",
+      "source": "044-卷07-章44-僧宁恕.md",
+      "source_sha256": "3529f4aa6334073d234f47209f3215eed2e0574e9e2e559477c19e77abf04e82",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "045",
+      "source": "045-卷08-章45-立碑之议.md",
+      "source_sha256": "0d5f0bc0dc2c8c1c1d7e61966cd0166e4cba961a8bc6ae61f6ce32613dff45b4",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "046",
+      "source": "046-卷08-章46-阿罗本.md",
+      "source_sha256": "da68ed618ba220b5d45d63be688eaeba74da0dd732c224436e6b650a04b3780b",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "047",
+      "source": "047-卷08-章47-耀森文.md",
+      "source_sha256": "c28502e0dfaf46075923aff85f6743f9c4d45d4f2208c82d9c942640b00788b6",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "048",
+      "source": "048-卷08-章48-吕秀岩.md",
+      "source_sha256": "7048fe4862c3889f3de9cb0418b6f387d2380326ccbc0716224ce626e5bc6e16",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "049",
+      "source": "049-卷08-章49-立碑.md",
+      "source_sha256": "b6757ea2cc49fe53fbea15ccc3d2443840af7c37f58dd3b7dbf7ed06aa69ef1a",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "050",
+      "source": "050-卷08-章50-郭子仪.md",
+      "source_sha256": "b3c2940fff0f7f2bbedbc36a65743cfd543bbc13f3e66f5fc331f971393f84b5",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "051",
+      "source": "051-卷08-章51-伊斯.md",
+      "source_sha256": "3dc938fe98e272db41d3180f496a92b877e15e9cb30396494b288b86d9bf3a47",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "052",
+      "source": "052-卷09-章52-般若.md",
+      "source_sha256": "dd970934dae06c3257f73a7bb8dccb6a22b7e3ec8361242ef45166823f726002",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "053",
+      "source": "053-卷09-章53-裴官人.md",
+      "source_sha256": "38f2a97687a7f00c2ad30d425f9161956c33817842555e3b3e7a51d5f919e146",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "054",
+      "source": "054-卷09-章54-纳尔赛.md",
+      "source_sha256": "71902d3524ac364ac2f64932a0f0010727d62f7fdab9aaf98d8b8213bce73eec",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "055",
+      "source": "055-卷09-章55-十一娘.md",
+      "source_sha256": "2b0d7f3251ef30dc612c4247583ca2c106a9163d4e10a4afa59fb5ae2498e24e",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "056",
+      "source": "056-卷09-章56-米继芬.md",
+      "source_sha256": "79076bf02da0bb53e48c65667e724b889d1fde2f5d3c0e15bf592ca6e6b3797f",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "057",
+      "source": "057-卷09-章57-拔阿罗.md",
+      "source_sha256": "0e137078ce02df26f813bcf4a9bda847b784fc7a0e3884162ce33b8243a229dc",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "058",
+      "source": "058-卷09-章58-提摩太.md",
+      "source_sha256": "01a613caed92e870c5211834fe75262f583394cde915c8c015c3e8a8213651c0",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "059",
+      "source": "059-卷09-章59-李素.md",
+      "source_sha256": "d8ba10cecdd41d8f08e47e1908df3d041f2aeba3fc3f014abe1a0c76173a346b",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "060",
+      "source": "060-卷09-章60-景净.md",
+      "source_sha256": "748400657411dc15e9a58472ffae9bdbe61b0cffadcf17cd8db32740270f018e",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "061",
+      "source": "061-卷10-章61-定额.md",
+      "source_sha256": "11fb0486322fc0c078e4d9e034c7931028b94d498768aa8b5a73911aaaa53ace",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "062",
+      "source": "062-卷10-章62-光正.md",
+      "source_sha256": "85de35fe2f103dfd9334e49c824a3cc6d5922a77c077c87987224ded580939f5",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "063",
+      "source": "063-卷10-章63-泗州.md",
+      "source_sha256": "de0dc902004693d15285773a3fce9b17d0e88e17f716e4c746ba75737abd7e76",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "064",
+      "source": "064-卷10-章64-安氏.md",
+      "source_sha256": "48fb549b02c4f48527464498516c0069742ba13b9d0828060b0d1de03230c359",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "065",
+      "source": "065-卷10-章65-七娘.md",
+      "source_sha256": "0151020dc99d52961560c19f63fbdb381a3da1ae26d0cd5ef902f79495bbd1b1",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "066",
+      "source": "066-卷10-章66-思圆.md",
+      "source_sha256": "ea1f5c592c1f8f1dd4fa0fdea993661fc0df6663cfd58ed5552045abc8d6a034",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "067",
+      "source": "067-卷10-章67-三代.md",
+      "source_sha256": "70b0bf5da7ba13245db6b83851e1da3ffc9bb744ae7377318bc82971211c05ae",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "068",
+      "source": "068-卷10-章68-何七.md",
+      "source_sha256": "c0dec2c2b3e546452e820e45756e9e51566b24eb666edb010bfb5e349e887ee3",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "069",
+      "source": "069-卷11-章69-牙帐.md",
+      "source_sha256": "ae9266b41b6fa4d5f03f0e79a7bdcab3055f242e8bd97545132b490f614ae675",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "070",
+      "source": "070-卷11-章70-阿依.md",
+      "source_sha256": "2e963ab4ae1e3e63154c4d1a47623d28bc689186d50fda93a3cd68e3233a1bca",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "071",
+      "source": "071-卷11-章71-去甚.md",
+      "source_sha256": "feeb8b5d9eceac937121bcbc9c9d79267851a2b110bd80e75a9424ac66660c72",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "072",
+      "source": "072-卷11-章72-日进.md",
+      "source_sha256": "5c0ed3bed2b5b805c0b7ff74d3d1cd2b0ad4fb0ebd2b27dd74f60cd2796ed92e",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "073",
+      "source": "073-卷11-章73-阿奴.md",
+      "source_sha256": "de7f91e4e9623aaff7ac44007e42419534623788b74938ed52da024e23b63d6a",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "074",
+      "source": "074-卷11-章74-三日.md",
+      "source_sha256": "3ab6e81712df77d94946d13b73105634c843725b9f3de77e662f760f40fd0b05",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "075",
+      "source": "075-卷11-章75-埋碑.md",
+      "source_sha256": "fd6c9ebc9dcbc8b6094b046498a057450e27541a52edcfa902ad36d139fbb621",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "076",
+      "source": "076-卷11-章76-本处.md",
+      "source_sha256": "00e2d7f8f113e69741d3f6e83f3f1b0dc6f4eedd57bf21b4bab2c054a5037cb9",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "077",
+      "source": "077-卷12-章77-降诞.md",
+      "source_sha256": "02723c4db6ed482524660a7c38db77ca5feb822ca047f9f892f708aa06d33abe",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "078",
+      "source": "078-卷12-章78-莫高窟.md",
+      "source_sha256": "b9608a7baa5062423a0102d4fa6e28bdbd01aede2a23cf3a125ae3c40ce78b85",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "079",
+      "source": "079-卷12-章79-莫贺延碛.md",
+      "source_sha256": "e8593e2e9ce8c0fdc544330602e41b784eff8ca159be4ea71aeaa531f4437705",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "080",
+      "source": "080-卷12-章80-殊途.md",
+      "source_sha256": "9f008287c6b630d0cda1239bd6a7a6fc1f48ab5bcc78aa4efc7ebb9c48f34bc7",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "081",
+      "source": "081-卷12-章81-四娘.md",
+      "source_sha256": "2563ba77174484dfc083e22bd01fc8cd5557edbeaf3efe559842993f94926fc7",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "082",
+      "source": "082-卷12-章82-王舍城.md",
+      "source_sha256": "1ff189460d38ae959cdd3707dd83065f0c8f5ee6c419aa3445508dfe8d3a97b8",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "083",
+      "source": "083-卷12-章83-金篦.md",
+      "source_sha256": "867da19450eca0d820d53a3eb86bb7a74bd310f1ecd236c4a3eba9e00a4441e6",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "084",
+      "source": "084-卷12-章84-萨朗.md",
+      "source_sha256": "d77cf2809bb0cd728e1b589e9c1979a92dfd276aea260917e4eb4716d878811d",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "085",
+      "source": "085-卷12-章85-净风.md",
+      "source_sha256": "5c10f5090c921c25fa7c95fae07e8f62ae3aff8cfd4924bc60493ea47d180567",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "086",
+      "source": "086-尾声-草原.md",
+      "source_sha256": "79ed435d205d5ba3ec121e145cd2bcc980fd81729a4d46702b7e49563085d221",
+      "translation": "text/086-에필로그-초원.md",
+      "status": "existing_needs_source_review"
+    },
+    {
+      "id": "099",
+      "source": "099-后记.md",
+      "source_sha256": "5374a27040ea99806da667dbb0a29290b0dc63f2f5af7dc494b47dfb64e28840",
+      "translation": "text/099-작가의-말.md",
+      "status": "existing_needs_source_review"
+    }
+  ],
+  "notes": [
+    "Existing translations have not yet been checked against the current Chinese revision.",
+    "Chapter 013 translated in full; Chinese character forms retained for the writing lessons.",
+    "Source uses simplified character components in the 莲 lesson; retained narrative meaning without editorial correction."
+  ]
+}
