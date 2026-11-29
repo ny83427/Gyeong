@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "ceb5031b65a84ab3053a5be07cbebeaf00da4d53",
-  "next_chapter": "014",
+  "next_chapter": "016",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -106,15 +106,27 @@
       "id": "014",
       "source": "014-卷04-章14-清渠.md",
       "source_sha256": "d8e882ac5292f6e8fd6d230715acee92eedab31f93677ac9a0c8ce6620430f8a",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/014-제14장-청거.md",
+      "status": "reviewed",
+      "source_commit": "ceb5031b65a84ab3053a5be07cbebeaf00da4d53",
+      "source_path": "正文/014-卷04-章14-清渠.md",
+      "translation_sha256": "020cbd30bb2c30c0f2e0779bf5bac88fb8b520bf527af8d2688cdf34dd6aacea",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/014.json"
     },
     {
       "id": "015",
       "source": "015-卷04-章15-一盂水.md",
       "source_sha256": "e0a407a7b080474861a8396b3795cc443a5b22e97b6edfa1c5932eb0664f499b",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/015-제15장-물-한-대접.md",
+      "status": "reviewed",
+      "source_commit": "ceb5031b65a84ab3053a5be07cbebeaf00da4d53",
+      "source_path": "正文/015-卷04-章15-一盂水.md",
+      "translation_sha256": "71ce3c9c1d9d72e0ef0889d4683aa402dacda085c81d570f31e599bdcd121895",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/015.json"
     },
     {
       "id": "016",
