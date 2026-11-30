@@ -808,15 +808,15 @@
   ],
   "last_batch": {
     "chapters": [
-      "034",
-      "035",
-      "036",
-      "037",
-      "038"
+      "039",
+      "040",
+      "041",
+      "042",
+      "043"
     ],
     "status": "reviewed",
     "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-    "remaining_translation": "039–085",
+    "remaining_translation": "044–085",
     "later_review": [
       "000–013",
       "086",
