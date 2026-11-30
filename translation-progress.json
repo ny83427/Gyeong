@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "next_chapter": "040",
+  "next_chapter": "041",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -444,8 +444,14 @@
       "id": "040",
       "source": "040-卷07-章40-来书.md",
       "source_sha256": "4475840e885f0a6e8acde2edebbe8aec8e822bb6055faae6f0fcc47b3049f64d",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/040-제40장-온-편지.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/040-卷07-章40-来书.md",
+      "translation_sha256": "5d00abb228b0220ba15bcae2349bf9a2b2e61cea8b601a80fb4ab99167b598fd",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/040.json"
     },
     {
       "id": "041",
