@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "next_chapter": "039",
+  "next_chapter": "040",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -431,8 +431,14 @@
       "id": "039",
       "source": "039-卷07-章39-重逢.md",
       "source_sha256": "a86e4404ab4727adf9224c3d013a1f8f8ae5f616ea15e49d59557a855f60bddc",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/039-제39장-재회.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/039-卷07-章39-重逢.md",
+      "translation_sha256": "e7eeae98eba07fd70d6da88f51687c4f8646072a5f584567a66c54b4f4bb446e",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/039.json"
     },
     {
       "id": "040",
