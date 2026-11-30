@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "next_chapter": "036",
+  "next_chapter": "038",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -392,15 +392,27 @@
       "id": "036",
       "source": "036-卷06-章36-单骑.md",
       "source_sha256": "6879dba028f88aa270e2ec3027ff12f74f94d33c523f0607df69742d1a624b14",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/036-제36장-단기.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/036-卷06-章36-单骑.md",
+      "translation_sha256": "0517de924621ffe58818fb31ae112a783f2c25b992b35015fe34dd8de4eb432d",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/036.json"
     },
     {
       "id": "037",
       "source": "037-卷07-章37-水与灯.md",
       "source_sha256": "53f3bd1fb2393a6efceb77b0c27b9fc3cff17d4be85c0117f468884c8e045f3b",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/037-제37장-물과-등불.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/037-卷07-章37-水与灯.md",
+      "translation_sha256": "ab34a4a3cdd81e09c11cee3e5139c4fed163f87ae72a26ae621746c54dbe3200",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/037.json"
     },
     {
       "id": "038",
