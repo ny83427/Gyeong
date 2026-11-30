@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "next_chapter": "043",
+  "next_chapter": "044",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -483,8 +483,14 @@
       "id": "043",
       "source": "043-卷07-章43-纳尔赛.md",
       "source_sha256": "f7fb90fc1385415d502966962482578385c7b0cffd6dec453d3e39b429dfe942",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/043-제43장-나르사이.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/043-卷07-章43-纳尔赛.md",
+      "translation_sha256": "230cabdddb4b5d8554345619190d288d9365814a356ede8959025b73edfb5264",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/043.json"
     },
     {
       "id": "044",
