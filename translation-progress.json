@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "next_chapter": "031",
+  "next_chapter": "034",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -327,22 +327,40 @@
       "id": "031",
       "source": "031-卷06-章31-沙布尔.md",
       "source_sha256": "ed817b0e03e2dab3a18bccb9d9ad6567d3f7559cc6ca630914892afbb4981c0f",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/031-제31장-샤푸르.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/031-卷06-章31-沙布尔.md",
+      "translation_sha256": "5c72147f0440b61ebce14ed573f21f8d5dc5a33cf56723cec1cbcb4e8d591a82",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/031.json"
     },
     {
       "id": "032",
       "source": "032-卷06-章32-手令.md",
       "source_sha256": "f0fd56310e50e1f0b3b078424dada237d6d7e79482c7a2b32695a4160a391f1f",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/032-제32장-친서-명령.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/032-卷06-章32-手令.md",
+      "translation_sha256": "6aa3497f79394be132a41840c01dbf39b0e90b586964060457aa63e85d61cbd5",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/032.json"
     },
     {
       "id": "033",
       "source": "033-卷06-章33-凉粥.md",
       "source_sha256": "0895944b6b2cf8970568287df7ae0856fa85fd8836bf8d8ad1c807cebcfa5aff",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/033-제33장-식은-죽.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/033-卷06-章33-凉粥.md",
+      "translation_sha256": "d0a6930b94cd88ec0d23f3a4780b575838c106d376ed01852d87cff1da49bba3",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/033.json"
     },
     {
       "id": "034",
@@ -730,15 +748,15 @@
   ],
   "last_batch": {
     "chapters": [
-      "024",
-      "025",
-      "026",
-      "027",
-      "028"
+      "029",
+      "030",
+      "031",
+      "032",
+      "033"
     ],
     "status": "reviewed",
     "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-    "remaining_translation": "029–085",
+    "remaining_translation": "034–085",
     "later_review": [
       "000–013",
       "086",
