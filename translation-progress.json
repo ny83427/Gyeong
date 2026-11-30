@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "ceb5031b65a84ab3053a5be07cbebeaf00da4d53",
-  "next_chapter": "016",
+  "next_chapter": "019",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -132,22 +132,40 @@
       "id": "016",
       "source": "016-卷04-章16-护教法王.md",
       "source_sha256": "90131d937a07fac591b94440332a5798c6a90f4c162bb217e7cca366c3fa141d",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/016-제16장-호교법왕.md",
+      "status": "reviewed",
+      "source_commit": "ceb5031b65a84ab3053a5be07cbebeaf00da4d53",
+      "source_path": "正文/016-卷04-章16-护教法王.md",
+      "translation_sha256": "e3d1ca36cdfeac65f2d0d158e9f9dc30812b722674424f2acbe5e562c970976d",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/016.json"
     },
     {
       "id": "017",
       "source": "017-卷04-章17-中军帐.md",
       "source_sha256": "a3ecfe1f8be564cef75466ab63a217f117bb49146e0f22130d5868f0eb9be4c7",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/017-제17장-중군-장막.md",
+      "status": "reviewed",
+      "source_commit": "ceb5031b65a84ab3053a5be07cbebeaf00da4d53",
+      "source_path": "正文/017-卷04-章17-中军帐.md",
+      "translation_sha256": "4abcb099fbc502bc9f9c29515cdd6239ccc043e14661720fcac4866edf72ae5d",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/017.json"
     },
     {
       "id": "018",
       "source": "018-卷04-章18-李嗣业.md",
       "source_sha256": "3973de30f664a62d1bcdb6b673215f3788fba8a5ab4eb2cedbecac58cd60908b",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/018-제18장-이사업.md",
+      "status": "reviewed",
+      "source_commit": "ceb5031b65a84ab3053a5be07cbebeaf00da4d53",
+      "source_path": "正文/018-卷04-章18-李嗣业.md",
+      "translation_sha256": "4f0d77b9d8a196b63715463436a3b1027f179d912ffcf09e4b59ec7de09f1607",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/018.json"
     },
     {
       "id": "019",
@@ -637,5 +655,23 @@
     "Existing translations have not yet been checked against the current Chinese revision.",
     "Chapter 013 translated in full; Chinese character forms retained for the writing lessons.",
     "Source uses simplified character components in the 莲 lesson; retained narrative meaning without editorial correction."
-  ]
+  ],
+  "last_batch": {
+    "chapters": [
+      "014",
+      "015",
+      "016",
+      "017",
+      "018"
+    ],
+    "status": "reviewed",
+    "source_commit": "ceb5031b65a84ab3053a5be07cbebeaf00da4d53",
+    "remaining_translation": "019–085",
+    "later_review": [
+      "000–013",
+      "086",
+      "099",
+      "any chapters changed in the Chinese source during translation"
+    ]
+  }
 }
