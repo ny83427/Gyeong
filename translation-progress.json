@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "next_chapter": "029",
+  "next_chapter": "031",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -301,15 +301,27 @@
       "id": "029",
       "source": "029-卷06-章29-柳珩.md",
       "source_sha256": "638e4024bcc46c43f7053b08fe6019ab2768423fc77efe8bbc969a2c67747cf3",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/029-제29장-유형.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/029-卷06-章29-柳珩.md",
+      "translation_sha256": "b3d0e25dc1f42317755221bc9ed0857b5f67b43b1de4fc7144642433ac64a749",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/029.json"
     },
     {
       "id": "030",
       "source": "030-卷06-章30-杜环.md",
       "source_sha256": "57464e0884484089d50b0a3deb36a975a84c9c4b25c4d8b50e7923236a07c51c",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/030-제30장-두환.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/030-卷06-章30-杜环.md",
+      "translation_sha256": "0994baeea3be06a654984999053b917125c69197f1ebc40a6e92d229bf951e81",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/030.json"
     },
     {
       "id": "031",
