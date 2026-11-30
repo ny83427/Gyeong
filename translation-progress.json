@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "next_chapter": "021",
+  "next_chapter": "024",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -197,22 +197,40 @@
       "id": "021",
       "source": "021-卷05-章21-义宁坊.md",
       "source_sha256": "b381a43914f808714a7836acc5c1da99224bc336cc8e1e91cdd0a35f66420b5f",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/021-제21장-의녕방.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/021-卷05-章21-义宁坊.md",
+      "translation_sha256": "271f135b566840010a072511c3d476f262033d825e1d96fb814d9a4890a54a65",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/021.json"
     },
     {
       "id": "022",
       "source": "022-卷05-章22-五十.md",
       "source_sha256": "95abab6be30d8a8945854503a69935d651339a3562a8a096038ba08df5b4eb7b",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/022-제22장-쉰-명.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/022-卷05-章22-五十.md",
+      "translation_sha256": "34957cb115db3ceaeb4721b35c63e7719bec521212997e6b7e1141f36ad0df39",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/022.json"
     },
     {
       "id": "023",
       "source": "023-卷05-章23-鞠杖.md",
       "source_sha256": "3367743080dcd75c1ecc35b1c052fc028d620aa351ddf393ffd6f6c466d7d869",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/023-제23장-격구채.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/023-卷05-章23-鞠杖.md",
+      "translation_sha256": "77d90fbbcc4ce2fdeae6f836f66e2d28448425c666ff57c9fe6f0cf5d261a10b",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/023.json"
     },
     {
       "id": "024",
@@ -670,15 +688,15 @@
   ],
   "last_batch": {
     "chapters": [
-      "014",
-      "015",
-      "016",
-      "017",
-      "018"
+      "019",
+      "020",
+      "021",
+      "022",
+      "023"
     ],
     "status": "reviewed",
-    "source_commit": "ceb5031b65a84ab3053a5be07cbebeaf00da4d53",
-    "remaining_translation": "019–085",
+    "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+    "remaining_translation": "024–085",
     "later_review": [
       "000–013",
       "086",
