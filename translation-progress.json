@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
-  "source_commit": "ceb5031b65a84ab3053a5be07cbebeaf00da4d53",
-  "next_chapter": "019",
+  "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+  "next_chapter": "021",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -171,15 +171,27 @@
       "id": "019",
       "source": "019-卷04-章19-促织.md",
       "source_sha256": "f13342ce4ab462abe58dc6ded102cd84d26f6074a13ec075556b011870341dc7",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/019-제19장-귀뚜라미.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/019-卷04-章19-促织.md",
+      "translation_sha256": "3477c0332244317382b67ff4f986ef8f229b9421f5ba79221fbd98c2e9190424",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/019.json"
     },
     {
       "id": "020",
       "source": "020-卷04-章20-天街.md",
       "source_sha256": "795c697b345c4ff2d61cd357384f94f2e82f7f1be0702e366addcab6fe8f1863",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/020-제20장-천가.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/020-卷04-章20-天街.md",
+      "translation_sha256": "b1478cdeed7c3d30782b6f2e00e125f2f014c867787700ff4d079084a92cdb96",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/020.json"
     },
     {
       "id": "021",
@@ -673,5 +685,10 @@
       "099",
       "any chapters changed in the Chinese source during translation"
     ]
+  },
+  "source_change_check": {
+    "previous_commit": "ceb5031b65a84ab3053a5be07cbebeaf00da4d53",
+    "checked_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+    "changed_novel_chapters": []
   }
 }
