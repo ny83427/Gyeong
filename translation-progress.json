@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "next_chapter": "044",
+  "next_chapter": "045",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -496,8 +496,14 @@
       "id": "044",
       "source": "044-卷07-章44-僧宁恕.md",
       "source_sha256": "3529f4aa6334073d234f47209f3215eed2e0574e9e2e559477c19e77abf04e82",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/044-제44장-승려-영서.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/044-卷07-章44-僧宁恕.md",
+      "translation_sha256": "75886fb0de0f5d5b7c8a3a8ac21d7f11c1848c81410d379a912851aa423c1499",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/044.json"
     },
     {
       "id": "045",
