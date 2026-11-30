@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "next_chapter": "035",
+  "next_chapter": "036",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -379,8 +379,14 @@
       "id": "035",
       "source": "035-卷06-章35-仆固怀恩.md",
       "source_sha256": "9252756309c5d8e885477d31444dac8fb2fec24e7168db427dfcad70b2265249",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/035-제35장-복고회은.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/035-卷06-章35-仆固怀恩.md",
+      "translation_sha256": "dcf548446c0c00e099455bb47560a70428933350a693a40b037e1de386643dd3",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/035.json"
     },
     {
       "id": "036",
