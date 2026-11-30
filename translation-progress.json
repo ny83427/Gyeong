@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "next_chapter": "042",
+  "next_chapter": "043",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -470,8 +470,14 @@
       "id": "042",
       "source": "042-卷07-章42-约南.md",
       "source_sha256": "8b75e952d7fd63cfeacb322f37f93a39c30fa045cd2244769b675aeebcfb13d2",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/042-제42장-요난.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/042-卷07-章42-约南.md",
+      "translation_sha256": "bf2027d2fcc6524f625dc1cf7dba5d0df5388a101001676e368bea23ba1e267a",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/042.json"
     },
     {
       "id": "043",
