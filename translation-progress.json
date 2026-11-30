@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "next_chapter": "038",
+  "next_chapter": "039",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -418,8 +418,14 @@
       "id": "038",
       "source": "038-卷07-章38-译经.md",
       "source_sha256": "5300eeb5759744657ea04df49d1b23474884b10e807c6e2b10d529beff977137",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/038-제38장-경전-번역.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/038-卷07-章38-译经.md",
+      "translation_sha256": "3a2495bd83e453d295b8c6a8ad90b8a3ed18f1307799bfc62006d66867079793",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/038.json"
     },
     {
       "id": "039",
@@ -772,15 +778,15 @@
   ],
   "last_batch": {
     "chapters": [
-      "029",
-      "030",
-      "031",
-      "032",
-      "033"
+      "034",
+      "035",
+      "036",
+      "037",
+      "038"
     ],
     "status": "reviewed",
     "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-    "remaining_translation": "034–085",
+    "remaining_translation": "039–085",
     "later_review": [
       "000–013",
       "086",
