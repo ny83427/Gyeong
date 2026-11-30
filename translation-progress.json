@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "next_chapter": "041",
+  "next_chapter": "042",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -457,8 +457,14 @@
       "id": "041",
       "source": "041-卷07-章41-婚礼.md",
       "source_sha256": "35b58f65a594751703ef50f6a21e69d3b074fa767a658cf45961d8461625f3fa",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/041-제41장-혼례.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/041-卷07-章41-婚礼.md",
+      "translation_sha256": "c610b56a0d8e3c1231f14bf79e19bddd9fb960139d5980498bfdd7d3c13774ec",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/041.json"
     },
     {
       "id": "042",
