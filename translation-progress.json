@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "next_chapter": "024",
+  "next_chapter": "026",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -236,15 +236,27 @@
       "id": "024",
       "source": "024-卷05-章24-紫袈裟.md",
       "source_sha256": "e24fbd2b144f6820306ce3dd557b2d609d808a5497e3c2749f5943bb00b18ad0",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/024-제24장-자색-가사.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/024-卷05-章24-紫袈裟.md",
+      "translation_sha256": "db2ebc2766d818326480472651c76ade03e78d390b860e6c5eaf2dcf75dfe312",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/024.json"
     },
     {
       "id": "025",
       "source": "025-卷05-章25-哭与笑.md",
       "source_sha256": "d2bd26e1010691fc1b508f07e94cc8e6f8457715ac9f4adca0003f0c6c7092ac",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/025-제25장-울음과-웃음.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/025-卷05-章25-哭与笑.md",
+      "translation_sha256": "a5942b661efed7b8554d329b1bcddf02c2b3c7236e0fd346bf9b8c08c5cb2dd5",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/025.json"
     },
     {
       "id": "026",
