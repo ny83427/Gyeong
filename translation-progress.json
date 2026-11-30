@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "next_chapter": "026",
+  "next_chapter": "029",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -253,7 +253,7 @@
       "status": "reviewed",
       "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
       "source_path": "正文/025-卷05-章25-哭与笑.md",
-      "translation_sha256": "a5942b661efed7b8554d329b1bcddf02c2b3c7236e0fd346bf9b8c08c5cb2dd5",
+      "translation_sha256": "5bcab0babccb74ef54683421b5092c5b6bd3b5d714dbc2e95332f8d1ffac9098",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/025.json"
@@ -262,22 +262,40 @@
       "id": "026",
       "source": "026-卷05-章26-岑参.md",
       "source_sha256": "9f4ce3df80520daba588c4ddb2c6f6828a6419639de0e8fb8a40d68892e1b985",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/026-제26장-잠삼.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/026-卷05-章26-岑参.md",
+      "translation_sha256": "3737cfe5599d414fdbb1f449972ba57031ead957d51c446e2ecd85854d9bb893",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/026.json"
     },
     {
       "id": "027",
       "source": "027-卷05-章27-段老七.md",
       "source_sha256": "5efd4918e56a789dcff3d7a540a273d0adbf1f4ff3611e070da205cdb3a960b2",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/027-제27장-단노칠.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/027-卷05-章27-段老七.md",
+      "translation_sha256": "e14b0bb3528621d1a37c165d6edb9b3376898362d97f89926e88a09b90fdf99b",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/027.json"
     },
     {
       "id": "028",
       "source": "028-卷06-章28-拔阿罗.md",
       "source_sha256": "ae05dd00ef09e38ca46ebb21332f7693482dbe435cb62d59950e1615c6a4bab3",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/028-제28장-발아라.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/028-卷06-章28-拔阿罗.md",
+      "translation_sha256": "09d356dbe736614036d44f36acb90184d41f94f152317f33f9548def0a9d6918",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/028.json"
     },
     {
       "id": "029",
@@ -700,15 +718,15 @@
   ],
   "last_batch": {
     "chapters": [
-      "019",
-      "020",
-      "021",
-      "022",
-      "023"
+      "024",
+      "025",
+      "026",
+      "027",
+      "028"
     ],
     "status": "reviewed",
     "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-    "remaining_translation": "024–085",
+    "remaining_translation": "029–085",
     "later_review": [
       "000–013",
       "086",
