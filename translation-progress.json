@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
-  "next_chapter": "056",
+  "next_chapter": "057",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -652,8 +652,14 @@
       "id": "056",
       "source": "056-卷09-章56-米继芬.md",
       "source_sha256": "79076bf02da0bb53e48c65667e724b889d1fde2f5d3c0e15bf592ca6e6b3797f",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/056-제56장-미계분.md",
+      "status": "reviewed",
+      "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
+      "source_path": "正文/056-卷09-章56-米继芬.md",
+      "translation_sha256": "108211dfee3e37923ee90bf8e5ded723bd9a0afebdc988664d8007179acc65b9",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/056.json"
     },
     {
       "id": "057",
