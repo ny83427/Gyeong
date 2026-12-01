@@ -76,9 +76,11 @@ def render_index(available):
 </section>
 <section class="volumes" aria-label="부별 표지">{covers}</section>
 <section id="contents"><h2>목차</h2>
-<ul class="standalone">{rows(CHAPTERS[:1], available)}</ul>
+<ul class="standalone">{rows([c for c in CHAPTERS if c["id"] == "000"], available)}</ul>
 {"".join(sections)}
-<ul class="standalone">{rows(CHAPTERS[-2:], available)}</ul></section>
+<ul class="standalone">{rows([c for c in CHAPTERS if c["id"] == "086"], available)}</ul>
+<h3>부록</h3><ol>{rows([c for c in CHAPTERS if c.get("kind") == "appendix"], available)}</ol>
+<ul class="standalone">{rows([c for c in CHAPTERS if c["id"] == "099"], available)}</ul></section>
 <footer><a href="https://ny83427.github.io/jing/" lang="zh-CN">中文版</a></footer>
 </main>
 """)

@@ -455,9 +455,99 @@
       "volume": 0
     },
     {
+      "id": "089",
+      "title": "부록 1　경교비 1: 개요",
+      "volume": 0,
+      "kind": "appendix"
+    },
+    {
+      "id": "090",
+      "title": "부록 2　경교비 2: 번역 대조",
+      "volume": 0,
+      "kind": "appendix"
+    },
+    {
+      "id": "091",
+      "title": "부록 3　경교비 3: 이사 고증",
+      "volume": 0,
+      "kind": "appendix"
+    },
+    {
+      "id": "092",
+      "title": "부록 4　경교비 4: 비문 인물 고증",
+      "volume": 0,
+      "kind": "appendix"
+    },
+    {
+      "id": "093",
+      "title": "부록 5　경교비 5: 빈례와 정관조의 외래 종교",
+      "volume": 0,
+      "kind": "appendix"
+    },
+    {
+      "id": "094",
+      "title": "부록 6　이단이라는 이름",
+      "volume": 0,
+      "kind": "appendix"
+    },
+    {
+      "id": "095",
+      "title": "부록 7　연표",
+      "volume": 0,
+      "kind": "appendix"
+    },
+    {
+      "id": "096",
+      "title": "부록 8　동방교회 역대 총대주교",
+      "volume": 0,
+      "kind": "appendix"
+    },
+    {
+      "id": "097",
+      "title": "부록 9　경교 용어 대조",
+      "volume": 0,
+      "kind": "appendix"
+    },
+    {
+      "id": "098",
+      "title": "부록 10　당송의 축국",
+      "volume": 0,
+      "kind": "appendix"
+    },
+    {
       "id": "099",
       "title": "작가의 말",
       "volume": 0
+    },
+    {
+      "id": "100",
+      "title": "부록 11　이지조의 「경교비를 읽고」",
+      "volume": 0,
+      "kind": "appendix"
+    },
+    {
+      "id": "101",
+      "title": "부록 12　지도",
+      "volume": 0,
+      "kind": "appendix"
+    },
+    {
+      "id": "102",
+      "title": "부록 13　회창 출주 3D 노선도",
+      "volume": 0,
+      "kind": "appendix"
+    },
+    {
+      "id": "103",
+      "title": "부록 14　대진사 속으로",
+      "volume": 0,
+      "kind": "appendix"
+    },
+    {
+      "id": "104",
+      "title": "부록 15　삼위몽도찬",
+      "volume": 0,
+      "kind": "appendix"
     }
   ]
 }

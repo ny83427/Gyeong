@@ -1,8 +1,8 @@
 {
   "source_repository": "ny83427/jing",
-  "source_commit": "c291798b9bf5c022c473894e75b1a7233cff0f19",
-  "next_chapter": "053",
-  "scope": "000–086 and 099; appendices excluded",
+  "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
+  "next_chapter": "056",
+  "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
       "id": "000",
@@ -613,22 +613,40 @@
       "id": "053",
       "source": "053-卷09-章53-裴官人.md",
       "source_sha256": "38f2a97687a7f00c2ad30d425f9161956c33817842555e3b3e7a51d5f919e146",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/053-제53장-배-관인.md",
+      "status": "reviewed",
+      "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
+      "source_path": "正文/053-卷09-章53-裴官人.md",
+      "translation_sha256": "fbadbb42c27775e186d750ae2734e23e606f7d42e158c418e53b739e86f4ff62",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/053.json"
     },
     {
       "id": "054",
       "source": "054-卷09-章54-纳尔赛.md",
       "source_sha256": "71902d3524ac364ac2f64932a0f0010727d62f7fdab9aaf98d8b8213bce73eec",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/054-제54장-나르사이.md",
+      "status": "reviewed",
+      "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
+      "source_path": "正文/054-卷09-章54-纳尔赛.md",
+      "translation_sha256": "19fe56cc08f583acfbe3eecc488655e2e13c201a62ad684662e80115817f4de8",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/054.json"
     },
     {
       "id": "055",
       "source": "055-卷09-章55-十一娘.md",
       "source_sha256": "2b0d7f3251ef30dc612c4247583ca2c106a9163d4e10a4afa59fb5ae2498e24e",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/055-제55장-십일낭.md",
+      "status": "reviewed",
+      "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
+      "source_path": "正文/055-卷09-章55-十一娘.md",
+      "translation_sha256": "c464403d44c5cd1365430f019885b6c81f09d910bbd3cb94bb03d2e36a11c11e",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/055.json"
     },
     {
       "id": "056",
@@ -848,11 +866,116 @@
       "status": "existing_needs_source_review"
     },
     {
+      "id": "089",
+      "source": "089-附录1-景教碑之一-大略.md",
+      "source_sha256": "2234a97120677be9d8311429b0a8e5c344d1fd19a9bf2716f49b9cf76ab97a5c",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "090",
+      "source": "090-附录2-景教碑之二-译文对照.md",
+      "source_sha256": "825156bbc7d200f9e4e9e5e40e80d187a6d077fbcae9535bcfd8847a8512986d",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "091",
+      "source": "091-附录3-景教碑之三-伊斯考.md",
+      "source_sha256": "544c7bbc214aff58bfccabf803326a1149376aec2eaae977a8a37504da0de9ae",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "092",
+      "source": "092-附录4-景教碑之四-碑中人物考.md",
+      "source_sha256": "dcc5073e6777c233c9c03ed445e60de5748cba706ce84b3653d43f1f52c66d24",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "093",
+      "source": "093-附录5-景教碑之五-宾礼与贞观朝的外来宗教.md",
+      "source_sha256": "a300cff351b1227f7de919d2f73894389017bca756ff3d7bfdcab21661949bc0",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "094",
+      "source": "094-附录6-异端之名.md",
+      "source_sha256": "25d5a3b15d3d6c0784b0cae78a0f93422478381a97607ec2293283912e9c7736",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "095",
+      "source": "095-附录7-年表.md",
+      "source_sha256": "f862f86b75f2f67bd08f34f9711dcfa0c897e4e3622bcb43b7820d42e366a5ca",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "096",
+      "source": "096-附录8-东方教会历任牧首.md",
+      "source_sha256": "cbc673c0fbdc0e0059af51c64a23469775d346d5779b57116cd8c3d31f51d13e",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "097",
+      "source": "097-附录9-景教术语对照.md",
+      "source_sha256": "546d822f57f2354e80359869086e3cf32ccb26706adeb9f30bdf4f50a0950dd4",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "098",
+      "source": "098-附录10-唐宋蹴鞠.md",
+      "source_sha256": "981d2462c91127b6b75c5969496206c9726a16144e72bd2285f7cfd1f423dde2",
+      "translation": null,
+      "status": "pending"
+    },
+    {
       "id": "099",
       "source": "099-后记.md",
       "source_sha256": "5374a27040ea99806da667dbb0a29290b0dc63f2f5af7dc494b47dfb64e28840",
       "translation": "text/099-작가의-말.md",
       "status": "existing_needs_source_review"
+    },
+    {
+      "id": "100",
+      "source": "100-附录11-李之藻读景教碑书后.md",
+      "source_sha256": "6a15950693262858ed465e1ae49f8375fc2b1a7a295ebbc02262d1911439d32c",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "101",
+      "source": "101-附录12-地图.md",
+      "source_sha256": "8dc72379c49ceb81becefb45144fab4bde87a8f3110e98a5d5936083083480c5",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "102",
+      "source": "102-附录13-会昌出走三维路线图.md",
+      "source_sha256": "1e2ddb2b399aacfd1f8e672755dcb79ec6a4c6e123354a7684e763bd58752915",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "103",
+      "source": "103-附录14-走进大秦寺.md",
+      "source_sha256": "a9129018dd9ba79c69d0a80645148b04af28f5fb1f8860fb252061845b1618bd",
+      "translation": null,
+      "status": "pending"
+    },
+    {
+      "id": "104",
+      "source": "104-附录15-三威蒙度赞.md",
+      "source_sha256": "16e1cba9a218db292c661f0cdd437f5f9d87658961e80f89865ea947c8f6c02b",
+      "translation": null,
+      "status": "pending"
     }
   ],
   "notes": [
@@ -862,25 +985,31 @@
   ],
   "last_batch": {
     "chapters": [
-      "044",
-      "045",
-      "046",
-      "047",
-      "048"
+      "049",
+      "050",
+      "051",
+      "052",
+      "053",
+      "054",
+      "055"
     ],
     "status": "reviewed",
-    "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-    "remaining_translation": "049–085",
+    "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
+    "remaining_translation": "056–085, 089–098, 100–104; then current-source review of 000–055, 086, 099 and any later source changes",
     "later_review": [
-      "000–013",
+      "000–055",
       "086",
       "099",
-      "any chapters changed in the Chinese source during translation"
+      "078 and 080 changed at source commit 86b793a5ce1d28418086eb484953f703ce850c77",
+      "any chapters or appendices changed during translation"
     ]
   },
   "source_change_check": {
-    "previous_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-    "checked_commit": "c291798b9bf5c022c473894e75b1a7233cff0f19",
-    "changed_novel_chapters": []
+    "previous_commit": "c291798b9bf5c022c473894e75b1a7233cff0f19",
+    "checked_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
+    "changed_novel_chapters": [
+      "078",
+      "080"
+    ]
   }
 }
