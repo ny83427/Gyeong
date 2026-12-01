@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
-  "next_chapter": "059",
+  "next_chapter": "060",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -691,8 +691,14 @@
       "id": "059",
       "source": "059-卷09-章59-李素.md",
       "source_sha256": "d8ba10cecdd41d8f08e47e1908df3d041f2aeba3fc3f014abe1a0c76173a346b",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/059-제59장-이소.md",
+      "status": "reviewed",
+      "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
+      "source_path": "正文/059-卷09-章59-李素.md",
+      "translation_sha256": "b3533eb519209ccd2f9c68fea6747829063aca56b4da05fb2d66a33342f3ec0f",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/059.json"
     },
     {
       "id": "060",
