@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "c291798b9bf5c022c473894e75b1a7233cff0f19",
-  "next_chapter": "050",
+  "next_chapter": "051",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -574,8 +574,14 @@
       "id": "050",
       "source": "050-卷08-章50-郭子仪.md",
       "source_sha256": "b3c2940fff0f7f2bbedbc36a65743cfd543bbc13f3e66f5fc331f971393f84b5",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/050-제50장-곽자의.md",
+      "status": "reviewed",
+      "source_commit": "c291798b9bf5c022c473894e75b1a7233cff0f19",
+      "source_path": "正文/050-卷08-章50-郭子仪.md",
+      "translation_sha256": "e5f399e4b48ea2ba04ed03d173adbe9b518803b358d6b5e8be77515dec2add39",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/050.json"
     },
     {
       "id": "051",
