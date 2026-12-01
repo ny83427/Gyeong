@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "c291798b9bf5c022c473894e75b1a7233cff0f19",
-  "next_chapter": "051",
+  "next_chapter": "052",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -587,8 +587,14 @@
       "id": "051",
       "source": "051-卷08-章51-伊斯.md",
       "source_sha256": "3dc938fe98e272db41d3180f496a92b877e15e9cb30396494b288b86d9bf3a47",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/051-제51장-이사.md",
+      "status": "reviewed",
+      "source_commit": "c291798b9bf5c022c473894e75b1a7233cff0f19",
+      "source_path": "正文/051-卷08-章51-伊斯.md",
+      "translation_sha256": "7ce0bf5164e39fe1027c62b92520e2b751ecd6daa79a445677240382bfd1150e",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/051.json"
     },
     {
       "id": "052",
