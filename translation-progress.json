@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "next_chapter": "045",
+  "next_chapter": "046",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -509,8 +509,14 @@
       "id": "045",
       "source": "045-卷08-章45-立碑之议.md",
       "source_sha256": "0d5f0bc0dc2c8c1c1d7e61966cd0166e4cba961a8bc6ae61f6ce32613dff45b4",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/045-제45장-비를-세우자는-논의.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/045-卷08-章45-立碑之议.md",
+      "translation_sha256": "676f14d450158abb8ce575ee992a46a038cd9b35972312c866289fafbf8fb50f",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/045.json"
     },
     {
       "id": "046",
