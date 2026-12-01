@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "next_chapter": "047",
+  "next_chapter": "048",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -535,8 +535,14 @@
       "id": "047",
       "source": "047-卷08-章47-耀森文.md",
       "source_sha256": "c28502e0dfaf46075923aff85f6743f9c4d45d4f2208c82d9c942640b00788b6",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/047-제47장-요삼문.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/047-卷08-章47-耀森文.md",
+      "translation_sha256": "9d3326d78df2a03e9d60c796497137ecd8cade41ea34a630250f62dc65ff78a6",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/047.json"
     },
     {
       "id": "048",
