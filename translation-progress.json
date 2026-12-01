@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "next_chapter": "048",
+  "next_chapter": "049",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -548,8 +548,14 @@
       "id": "048",
       "source": "048-卷08-章48-吕秀岩.md",
       "source_sha256": "7048fe4862c3889f3de9cb0418b6f387d2380326ccbc0716224ce626e5bc6e16",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/048-제48장-여수암.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/048-卷08-章48-吕秀岩.md",
+      "translation_sha256": "50bb1ce86960912ffcf12de3629899afa5cf4fa573b34f227938cb630df6c6e7",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/048.json"
     },
     {
       "id": "049",
