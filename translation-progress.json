@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
-  "next_chapter": "058",
+  "next_chapter": "059",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -678,8 +678,14 @@
       "id": "058",
       "source": "058-卷09-章58-提摩太.md",
       "source_sha256": "01a613caed92e870c5211834fe75262f583394cde915c8c015c3e8a8213651c0",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/058-제58장-티모테오.md",
+      "status": "reviewed",
+      "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
+      "source_path": "正文/058-卷09-章58-提摩太.md",
+      "translation_sha256": "9fbf8cbfcb1f8cf15ac8a5b3b2676a5b46229ae1d06288a13ad28571fcf6a595",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/058.json"
     },
     {
       "id": "059",
