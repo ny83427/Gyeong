@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
-  "next_chapter": "057",
+  "next_chapter": "058",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -666,15 +666,13 @@
       "source": "057-卷09-章57-拔阿罗.md",
       "source_sha256": "0e137078ce02df26f813bcf4a9bda847b784fc7a0e3884162ce33b8243a229dc",
       "translation": "text/057-제57장-발아라.md",
-      "status": "in_progress",
+      "status": "reviewed",
       "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
       "source_path": "正文/057-卷09-章57-拔阿罗.md",
-      "translation_sha256": "fd0055f1f4d9398b70e62aae419289c9011fa40ddf61f0665f327b46d20a91b4",
-      "coverage_checked": false,
-      "semantic_reviewed": false,
-      "completed_blocks": 15,
-      "total_blocks": 82,
-      "checkpoint_note": "Translated blocks 001–015 through the first scene separator; resume at the winter south-city garden paragraph."
+      "translation_sha256": "91f6d893da75ddffaff989f2b91a85284e1a8ea2789c1311bf6bd801a0c9099c",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/057.json"
     },
     {
       "id": "058",
