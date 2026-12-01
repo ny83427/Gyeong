@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "c291798b9bf5c022c473894e75b1a7233cff0f19",
-  "next_chapter": "052",
+  "next_chapter": "053",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -600,8 +600,14 @@
       "id": "052",
       "source": "052-卷09-章52-般若.md",
       "source_sha256": "dd970934dae06c3257f73a7bb8dccb6a22b7e3ec8361242ef45166823f726002",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/052-제52장-반야.md",
+      "status": "reviewed",
+      "source_commit": "c291798b9bf5c022c473894e75b1a7233cff0f19",
+      "source_path": "正文/052-卷09-章52-般若.md",
+      "translation_sha256": "50990799ce3128ae330670300f912f5b697c4b7cb4fdc451432992a4343eb04d",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/052.json"
     },
     {
       "id": "053",
