@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
-  "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "next_chapter": "049",
+  "source_commit": "c291798b9bf5c022c473894e75b1a7233cff0f19",
+  "next_chapter": "050",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -561,8 +561,14 @@
       "id": "049",
       "source": "049-卷08-章49-立碑.md",
       "source_sha256": "b6757ea2cc49fe53fbea15ccc3d2443840af7c37f58dd3b7dbf7ed06aa69ef1a",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/049-제49장-비를-세우다.md",
+      "status": "reviewed",
+      "source_commit": "c291798b9bf5c022c473894e75b1a7233cff0f19",
+      "source_path": "正文/049-卷08-章49-立碑.md",
+      "translation_sha256": "b5610f747918db94783e97a0b658d726750c3e5bfefa6c99b8d9495ad456d72d",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/049.json"
     },
     {
       "id": "050",
