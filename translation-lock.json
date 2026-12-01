@@ -1,14 +1,11 @@
 {
-  "status": "running",
-  "batch": [
+  "status": "idle",
+  "last_completed_batch": [
     "044",
     "045",
     "046",
     "047",
     "048"
   ],
-  "started_at": "2026-11-30T23:40:00Z",
-  "resumed_at": "2026-12-01T03:40:00Z",
-  "expires_at": "2026-12-01T05:30:00Z",
-  "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7"
+  "next_chapter": "049"
 }

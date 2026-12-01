@@ -539,7 +539,7 @@
       "status": "reviewed",
       "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
       "source_path": "正文/047-卷08-章47-耀森文.md",
-      "translation_sha256": "9d3326d78df2a03e9d60c796497137ecd8cade41ea34a630250f62dc65ff78a6",
+      "translation_sha256": "728acf8e85a4039f2b7c69e0c33e1b34e8c4df3700a11fc6f59a13cd8ac811bc",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/047.json"
@@ -838,15 +838,15 @@
   ],
   "last_batch": {
     "chapters": [
-      "039",
-      "040",
-      "041",
-      "042",
-      "043"
+      "044",
+      "045",
+      "046",
+      "047",
+      "048"
     ],
     "status": "reviewed",
     "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-    "remaining_translation": "044–085",
+    "remaining_translation": "049–085",
     "later_review": [
       "000–013",
       "086",
@@ -855,8 +855,8 @@
     ]
   },
   "source_change_check": {
-    "previous_commit": "ceb5031b65a84ab3053a5be07cbebeaf00da4d53",
-    "checked_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+    "previous_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+    "checked_commit": "c291798b9bf5c022c473894e75b1a7233cff0f19",
     "changed_novel_chapters": []
   }
 }
