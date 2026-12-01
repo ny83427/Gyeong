@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
-  "next_chapter": "046",
+  "next_chapter": "047",
   "scope": "000–086 and 099; appendices excluded",
   "chapters": [
     {
@@ -522,8 +522,14 @@
       "id": "046",
       "source": "046-卷08-章46-阿罗本.md",
       "source_sha256": "da68ed618ba220b5d45d63be688eaeba74da0dd732c224436e6b650a04b3780b",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/046-제46장-아라본.md",
+      "status": "reviewed",
+      "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
+      "source_path": "正文/046-卷08-章46-阿罗本.md",
+      "translation_sha256": "8c9ba77b92b7d70a7af9382fd9b533fae548ed592d23af27e6cf38e65caad68c",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/046.json"
     },
     {
       "id": "047",
