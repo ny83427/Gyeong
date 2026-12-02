@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
-  "next_chapter": "067",
+  "next_chapter": "068",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -796,16 +796,13 @@
       "source": "067-卷10-章67-三代.md",
       "source_sha256": "70b0bf5da7ba13245db6b83851e1da3ffc9bb744ae7377318bc82971211c05ae",
       "translation": "text/067-제67장-삼대.md",
-      "status": "in_progress",
+      "status": "reviewed",
       "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
       "source_path": "正文/067-卷10-章67-三代.md",
-      "translation_sha256": "4ce9bfb4eaeb2814a949ecbfd205258d0b3390771b2e54524e0e52b95fbf9d4b",
-      "coverage_checked": false,
-      "semantic_reviewed": false,
-      "review_record": "translation-reviews/067.json",
-      "partial_units_translated": 40,
-      "total_units": 107,
-      "resume_unit": "067-041"
+      "translation_sha256": "29deb91533bb102a213f25853c927670ffefac5036165e469731be3bbc64fcd4",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/067.json"
     },
     {
       "id": "068",
