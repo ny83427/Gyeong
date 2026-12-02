@@ -782,8 +782,17 @@
       "id": "066",
       "source": "066-卷10-章66-思圆.md",
       "source_sha256": "ea1f5c592c1f8f1dd4fa0fdea993661fc0df6663cfd58ed5552045abc8d6a034",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/066-제66장-사원.md",
+      "status": "in_progress",
+      "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
+      "source_path": "正文/066-卷10-章66-思圆.md",
+      "translation_sha256": "b7bcd80f80e72851114ac917be5005c0445d2058f25e8fe244446dbe38c7ebfa",
+      "coverage_checked": false,
+      "semantic_reviewed": false,
+      "review_record": "translation-reviews/066.json",
+      "partial_units_translated": 45,
+      "total_units": 153,
+      "resume_unit": "066-046"
     },
     {
       "id": "067",
