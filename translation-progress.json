@@ -1069,17 +1069,30 @@
   ],
   "last_batch": {
     "chapters": [
-      "056",
-      "057",
-      "058",
-      "059",
-      "060",
-      "061",
-      "062"
+      "063",
+      "064",
+      "065",
+      "066",
+      "067",
+      "068",
+      "069"
     ],
-    "status": "reviewed_and_published",
+    "status": "reviewed_and_built",
     "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
-    "remaining_translation": "063–085, 089–098, 100–104; then current-source review of 000–055, 086, 099 and all source-changed works",
+    "site_checks": {
+      "chapter_pages": 72,
+      "broken_internal_links": 0,
+      "navigation_checked": [
+        "063",
+        "064",
+        "065",
+        "066",
+        "067",
+        "068",
+        "069"
+      ]
+    },
+    "remaining_translation": "070–085, 089–098, 100–104; then current-source review of 000–055, 086, 099 and all source-changed works",
     "later_review": [
       "000–055",
       "086",
