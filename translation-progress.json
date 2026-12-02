@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
-  "next_chapter": "064",
+  "next_chapter": "065",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -756,8 +756,14 @@
       "id": "064",
       "source": "064-卷10-章64-安氏.md",
       "source_sha256": "48fb549b02c4f48527464498516c0069742ba13b9d0828060b0d1de03230c359",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/064-제64장-안씨.md",
+      "status": "reviewed",
+      "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
+      "source_path": "正文/064-卷10-章64-安氏.md",
+      "translation_sha256": "53133ce8a9218a965a3e7959c5f59663427eec527d5b09c1d4fbbd838082a3a1",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/064.json"
     },
     {
       "id": "065",
