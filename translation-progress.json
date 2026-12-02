@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
-  "next_chapter": "071",
+  "next_chapter": "072",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -847,8 +847,14 @@
       "id": "071",
       "source": "071-卷11-章71-去甚.md",
       "source_sha256": "feeb8b5d9eceac937121bcbc9c9d79267851a2b110bd80e75a9424ac66660c72",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/071-제71장-거심.md",
+      "status": "reviewed",
+      "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
+      "source_path": "正文/071-卷11-章71-去甚.md",
+      "translation_sha256": "1ae5038beb12c370440ed12769fd4ee0c8984e255a7e75a6107378eb14cbb3ba",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/071.json"
     },
     {
       "id": "072",
