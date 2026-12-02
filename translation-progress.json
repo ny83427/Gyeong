@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
-  "source_commit": "71df2d9687cbb6fb0a62908873b2873439b382c0",
-  "next_chapter": "062",
+  "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
+  "next_chapter": "063",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -730,8 +730,14 @@
       "id": "062",
       "source": "062-卷10-章62-光正.md",
       "source_sha256": "85de35fe2f103dfd9334e49c824a3cc6d5922a77c077c87987224ded580939f5",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/062-제62장-광정.md",
+      "status": "reviewed",
+      "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
+      "source_path": "正文/062-卷10-章62-光正.md",
+      "translation_sha256": "f95575ed06ebef33261c906fff0320575770f1d66716bfee141052d6d466ad8f",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/062.json"
     },
     {
       "id": "063",
@@ -1021,34 +1027,33 @@
   ],
   "last_batch": {
     "chapters": [
-      "049",
-      "050",
-      "051",
-      "052",
-      "053",
-      "054",
-      "055"
+      "056",
+      "057",
+      "058",
+      "059",
+      "060",
+      "061",
+      "062"
     ],
-    "status": "reviewed",
-    "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
-    "remaining_translation": "056–085, 089–098, 100–104; then current-source review of 000–055, 086, 099 and any later source changes",
+    "status": "reviewed_and_published",
+    "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
+    "remaining_translation": "063–085, 089–098, 100–104; then current-source review of 000–055, 086, 099 and all source-changed works",
     "later_review": [
       "000–055",
       "086",
       "099",
       "078 and 080 changed at source commit 86b793a5ce1d28418086eb484953f703ce850c77",
-      "any chapters or appendices changed during translation",
-      "042, 043, 044 and 054 changed at source commit 71df2d9687cbb6fb0a62908873b2873439b382c0"
+      "042, 043, 044 and 054 changed at source commit 71df2d9687cbb6fb0a62908873b2873439b382c0",
+      "043 and 044 changed again at source commit 70e6182904baeec4677929846d27ed1a5d33b0ec",
+      "any chapters or appendices changed during translation"
     ]
   },
   "source_change_check": {
-    "previous_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
-    "checked_commit": "71df2d9687cbb6fb0a62908873b2873439b382c0",
+    "previous_commit": "71df2d9687cbb6fb0a62908873b2873439b382c0",
+    "checked_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
     "changed_novel_chapters": [
-      "042",
       "043",
-      "044",
-      "054"
+      "044"
     ]
   }
 }
