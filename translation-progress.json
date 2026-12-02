@@ -795,8 +795,17 @@
       "id": "067",
       "source": "067-卷10-章67-三代.md",
       "source_sha256": "70b0bf5da7ba13245db6b83851e1da3ffc9bb744ae7377318bc82971211c05ae",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/067-제67장-삼대.md",
+      "status": "in_progress",
+      "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
+      "source_path": "正文/067-卷10-章67-三代.md",
+      "translation_sha256": "4ce9bfb4eaeb2814a949ecbfd205258d0b3390771b2e54524e0e52b95fbf9d4b",
+      "coverage_checked": false,
+      "semantic_reviewed": false,
+      "review_record": "translation-reviews/067.json",
+      "partial_units_translated": 40,
+      "total_units": 107,
+      "resume_unit": "067-041"
     },
     {
       "id": "068",
