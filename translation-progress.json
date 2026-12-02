@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
-  "next_chapter": "063",
+  "next_chapter": "064",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -743,8 +743,14 @@
       "id": "063",
       "source": "063-卷10-章63-泗州.md",
       "source_sha256": "de0dc902004693d15285773a3fce9b17d0e88e17f716e4c746ba75737abd7e76",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/063-제63장-사주.md",
+      "status": "reviewed",
+      "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
+      "source_path": "正文/063-卷10-章63-泗州.md",
+      "translation_sha256": "d197818d7614cf07d99142e12fb77097bb768b14f51a4599bfdfece56da1b9a7",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/063.json"
     },
     {
       "id": "064",
