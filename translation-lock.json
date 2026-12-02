@@ -10,8 +10,8 @@
     "062"
   ],
   "started_at": "2026-12-01T17:34:00Z",
-  "expires_at": "2026-12-02T03:30:00Z",
-  "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
-  "checkpoint": "060",
-  "next_chapter": "061"
+  "expires_at": "2026-12-02T05:30:00Z",
+  "source_commit": "71df2d9687cbb6fb0a62908873b2873439b382c0",
+  "checkpoint": "061",
+  "next_chapter": "062"
 }

@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
-  "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
-  "next_chapter": "061",
+  "source_commit": "71df2d9687cbb6fb0a62908873b2873439b382c0",
+  "next_chapter": "062",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -471,12 +471,12 @@
       "source": "042-卷07-章42-约南.md",
       "source_sha256": "8b75e952d7fd63cfeacb322f37f93a39c30fa045cd2244769b675aeebcfb13d2",
       "translation": "text/042-제42장-요난.md",
-      "status": "reviewed",
+      "status": "existing_needs_source_review",
       "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
       "source_path": "正文/042-卷07-章42-约南.md",
       "translation_sha256": "bf2027d2fcc6524f625dc1cf7dba5d0df5388a101001676e368bea23ba1e267a",
-      "coverage_checked": true,
-      "semantic_reviewed": true,
+      "coverage_checked": false,
+      "semantic_reviewed": false,
       "review_record": "translation-reviews/042.json"
     },
     {
@@ -484,12 +484,12 @@
       "source": "043-卷07-章43-纳尔赛.md",
       "source_sha256": "f7fb90fc1385415d502966962482578385c7b0cffd6dec453d3e39b429dfe942",
       "translation": "text/043-제43장-나르사이.md",
-      "status": "reviewed",
+      "status": "existing_needs_source_review",
       "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
       "source_path": "正文/043-卷07-章43-纳尔赛.md",
       "translation_sha256": "230cabdddb4b5d8554345619190d288d9365814a356ede8959025b73edfb5264",
-      "coverage_checked": true,
-      "semantic_reviewed": true,
+      "coverage_checked": false,
+      "semantic_reviewed": false,
       "review_record": "translation-reviews/043.json"
     },
     {
@@ -497,12 +497,12 @@
       "source": "044-卷07-章44-僧宁恕.md",
       "source_sha256": "3529f4aa6334073d234f47209f3215eed2e0574e9e2e559477c19e77abf04e82",
       "translation": "text/044-제44장-승려-영서.md",
-      "status": "reviewed",
+      "status": "existing_needs_source_review",
       "source_commit": "8bf0a8aa09f6d97813082a5e9c7e20dc685086d7",
       "source_path": "正文/044-卷07-章44-僧宁恕.md",
       "translation_sha256": "75886fb0de0f5d5b7c8a3a8ac21d7f11c1848c81410d379a912851aa423c1499",
-      "coverage_checked": true,
-      "semantic_reviewed": true,
+      "coverage_checked": false,
+      "semantic_reviewed": false,
       "review_record": "translation-reviews/044.json"
     },
     {
@@ -627,12 +627,12 @@
       "source": "054-卷09-章54-纳尔赛.md",
       "source_sha256": "71902d3524ac364ac2f64932a0f0010727d62f7fdab9aaf98d8b8213bce73eec",
       "translation": "text/054-제54장-나르사이.md",
-      "status": "reviewed",
+      "status": "existing_needs_source_review",
       "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
       "source_path": "正文/054-卷09-章54-纳尔赛.md",
       "translation_sha256": "19fe56cc08f583acfbe3eecc488655e2e13c201a62ad684662e80115817f4de8",
-      "coverage_checked": true,
-      "semantic_reviewed": true,
+      "coverage_checked": false,
+      "semantic_reviewed": false,
       "review_record": "translation-reviews/054.json"
     },
     {
@@ -717,8 +717,14 @@
       "id": "061",
       "source": "061-卷10-章61-定额.md",
       "source_sha256": "11fb0486322fc0c078e4d9e034c7931028b94d498768aa8b5a73911aaaa53ace",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/061-제61장-정원.md",
+      "status": "reviewed",
+      "source_commit": "71df2d9687cbb6fb0a62908873b2873439b382c0",
+      "source_path": "正文/061-卷10-章61-定额.md",
+      "translation_sha256": "41261c6b1b1c7ca2e610576b53b237b53b650c9c053cc0eeb3d6a6d8123f28d5",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/061.json"
     },
     {
       "id": "062",
@@ -1031,15 +1037,18 @@
       "086",
       "099",
       "078 and 080 changed at source commit 86b793a5ce1d28418086eb484953f703ce850c77",
-      "any chapters or appendices changed during translation"
+      "any chapters or appendices changed during translation",
+      "042, 043, 044 and 054 changed at source commit 71df2d9687cbb6fb0a62908873b2873439b382c0"
     ]
   },
   "source_change_check": {
-    "previous_commit": "c291798b9bf5c022c473894e75b1a7233cff0f19",
-    "checked_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
+    "previous_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
+    "checked_commit": "71df2d9687cbb6fb0a62908873b2873439b382c0",
     "changed_novel_chapters": [
-      "078",
-      "080"
+      "042",
+      "043",
+      "044",
+      "054"
     ]
   }
 }
