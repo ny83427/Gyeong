@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
-  "next_chapter": "072",
+  "next_chapter": "073",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -860,8 +860,14 @@
       "id": "072",
       "source": "072-卷11-章72-日进.md",
       "source_sha256": "5c0ed3bed2b5b805c0b7ff74d3d1cd2b0ad4fb0ebd2b27dd74f60cd2796ed92e",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/072-제72장-일진.md",
+      "status": "reviewed",
+      "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
+      "source_path": "正文/072-卷11-章72-日进.md",
+      "translation_sha256": "9da0aa313a67f0d43814905f5171f7be190872ed0a08d0093fd99de8fc589001",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/072.json"
     },
     {
       "id": "073",
