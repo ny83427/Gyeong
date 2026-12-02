@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
-  "next_chapter": "060",
+  "next_chapter": "061",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -704,8 +704,14 @@
       "id": "060",
       "source": "060-卷09-章60-景净.md",
       "source_sha256": "748400657411dc15e9a58472ffae9bdbe61b0cffadcf17cd8db32740270f018e",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/060-제60장-경정.md",
+      "status": "reviewed",
+      "source_commit": "86b793a5ce1d28418086eb484953f703ce850c77",
+      "source_path": "正文/060-卷09-章60-景净.md",
+      "translation_sha256": "e260b5d654ed993a4cce132d12193b20dbce5a2465686e12f9a8d51dd7903a2b",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/060.json"
     },
     {
       "id": "061",
