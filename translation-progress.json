@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
-  "next_chapter": "069",
+  "next_chapter": "070",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -821,8 +821,14 @@
       "id": "069",
       "source": "069-卷11-章69-牙帐.md",
       "source_sha256": "ae9266b41b6fa4d5f03f0e79a7bdcab3055f242e8bd97545132b490f614ae675",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/069-제69장-아장.md",
+      "status": "reviewed",
+      "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
+      "source_path": "正文/069-卷11-章69-牙帐.md",
+      "translation_sha256": "094b5366d39553072f8e0b87a5802b06544f27296f99c1608af080d856ba0b1f",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/069.json"
     },
     {
       "id": "070",
