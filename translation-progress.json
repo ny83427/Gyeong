@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
-  "next_chapter": "070",
+  "next_chapter": "071",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -834,8 +834,14 @@
       "id": "070",
       "source": "070-卷11-章70-阿依.md",
       "source_sha256": "2e963ab4ae1e3e63154c4d1a47623d28bc689186d50fda93a3cd68e3233a1bca",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/070-제70장-아이.md",
+      "status": "reviewed",
+      "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
+      "source_path": "正文/070-卷11-章70-阿依.md",
+      "translation_sha256": "9bba26b197e0c3b1317ea3b38754f00d2505edfc6002de8290dfdf67a801c956",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/070.json"
     },
     {
       "id": "071",
