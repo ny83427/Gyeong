@@ -1077,8 +1077,11 @@
       "068",
       "069"
     ],
-    "status": "reviewed_and_built",
+    "status": "reviewed_and_published",
     "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
+    "publish_commit": "143f97ae871435a76f68293944ead87f11c913dd",
+    "pages_workflow": "https://github.com/ny83427/Gyeong/actions/runs/46934533865",
+    "pages_url": "https://ny83427.github.io/Gyeong/069.html",
     "site_checks": {
       "chapter_pages": 72,
       "broken_internal_links": 0,

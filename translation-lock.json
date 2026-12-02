@@ -1,5 +1,5 @@
 {
-  "status": "deploying",
+  "status": "released",
   "batch": [
     "063",
     "064",
@@ -14,5 +14,5 @@
   "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
   "checkpoint": "069",
   "next_chapter": "070",
-  "released_at": null
+  "released_at": "2026-12-02T17:48:11Z"
 }
