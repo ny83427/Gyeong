@@ -10,11 +10,9 @@
     "069"
   ],
   "started_at": "2026-12-02T07:36:00Z",
-  "expires_at": "2026-12-02T13:30:00Z",
+  "expires_at": "2026-12-02T15:30:00Z",
   "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
-  "checkpoint": "064",
-  "next_chapter": "065",
-  "released_at": null,
-  "partial_checkpoint": "065-052",
-  "resume_unit": "065-053"
+  "checkpoint": "065",
+  "next_chapter": "066",
+  "released_at": null
 }

@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
-  "next_chapter": "065",
+  "next_chapter": "066",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -770,16 +770,13 @@
       "source": "065-卷10-章65-七娘.md",
       "source_sha256": "0151020dc99d52961560c19f63fbdb381a3da1ae26d0cd5ef902f79495bbd1b1",
       "translation": "text/065-제65장-칠낭.md",
-      "status": "in_progress",
+      "status": "reviewed",
       "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
       "source_path": "正文/065-卷10-章65-七娘.md",
-      "translation_sha256": "bba7a83c4a53c500a595b1763b05563e04f455eb4cfa7378714f848a332f35c9",
-      "coverage_checked": false,
-      "semantic_reviewed": false,
-      "review_record": "translation-reviews/065.json",
-      "partial_units_translated": 52,
-      "total_units": 140,
-      "resume_unit": "065-053"
+      "translation_sha256": "e2efa7e3a500eeabe30a834a1cf14dcb87ba1ed5d0a8cabb4d225a3a8ba13faa",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/065.json"
     },
     {
       "id": "066",
