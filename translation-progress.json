@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
-  "next_chapter": "068",
+  "next_chapter": "069",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -808,8 +808,14 @@
       "id": "068",
       "source": "068-卷10-章68-何七.md",
       "source_sha256": "c0dec2c2b3e546452e820e45756e9e51566b24eb666edb010bfb5e349e887ee3",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/068-제68장-하칠.md",
+      "status": "reviewed",
+      "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
+      "source_path": "正文/068-卷10-章68-何七.md",
+      "translation_sha256": "4f94e7390e8d60013e3ab8811df638b2808a385dca9613b10ee2bab58b2ca608",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/068.json"
     },
     {
       "id": "069",
