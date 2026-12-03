@@ -1164,7 +1164,7 @@
     "status": "reviewed_and_published",
     "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
     "publish_commit": "49f376ba7f0303a9fc7571fe0683e8547e1d7534",
-    "pages_workflow": null,
+    "pages_workflow": "not_configured_branch_source_live_verified",
     "pages_url": "https://ny83427.github.io/Gyeong/083.html",
     "site_checks": {
       "chapter_pages": 86,
@@ -1179,8 +1179,8 @@
         "082",
         "083"
       ],
-      "live_http_status": null,
-      "live_title": null
+      "live_http_status": 200,
+      "live_title": "제83장　금빛 침 | 경(景)"
     },
     "remaining_translation": "084–085, 089–098, 100–104; then current-source review of 000–055, 061, 073, 086, 099 and all source-changed works",
     "later_review": [
