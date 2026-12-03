@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "080",
+  "next_chapter": "081",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -963,9 +963,15 @@
     {
       "id": "080",
       "source": "080-卷12-章80-殊途.md",
-      "source_sha256": "9f008287c6b630d0cda1239bd6a7a6fc1f48ab5bcc78aa4efc7ebb9c48f34bc7",
-      "translation": null,
-      "status": "pending"
+      "source_sha256": "d3ea5635207ff5d791bd4c202175c0a948997bd9349c2bc6dcfb33542aa78853",
+      "translation": "text/080-제80장-서로-다른-길.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/080-卷12-章80-殊途.md",
+      "translation_sha256": "7b36827da422e59ecd3e18562a18c62a1be6f251f10896c35b4dda511dd09d3a",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/080.json"
     },
     {
       "id": "081",
