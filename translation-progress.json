@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "083",
+  "next_chapter": "084",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -1003,8 +1003,14 @@
       "id": "083",
       "source": "083-卷12-章83-金篦.md",
       "source_sha256": "867da19450eca0d820d53a3eb86bb7a74bd310f1ecd236c4a3eba9e00a4441e6",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/083-제83장-금비.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/083-卷12-章83-金篦.md",
+      "translation_sha256": "d3b0ec75797017e5495155bb5399248b9f98147054fdc9c92fa4edb2975b25ae",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/083.json"
     },
     {
       "id": "084",
