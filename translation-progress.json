@@ -1111,33 +1111,35 @@
   ],
   "last_batch": {
     "chapters": [
-      "063",
-      "064",
-      "065",
-      "066",
-      "067",
-      "068",
-      "069"
+      "070",
+      "071",
+      "072",
+      "073",
+      "074",
+      "075",
+      "076"
     ],
     "status": "reviewed_and_published",
-    "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
-    "publish_commit": "143f97ae871435a76f68293944ead87f11c913dd",
-    "pages_workflow": "https://github.com/ny83427/Gyeong/actions/runs/46934533865",
-    "pages_url": "https://ny83427.github.io/Gyeong/069.html",
+    "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+    "publish_commit": "2377a4dd9650fdf6eb78c61efd805e7e3c47b9aa",
+    "pages_workflow": null,
+    "pages_url": "https://ny83427.github.io/Gyeong/076.html",
     "site_checks": {
-      "chapter_pages": 72,
+      "chapter_pages": 79,
       "broken_internal_links": 0,
       "navigation_checked": [
-        "063",
-        "064",
-        "065",
-        "066",
-        "067",
-        "068",
-        "069"
-      ]
+        "070",
+        "071",
+        "072",
+        "073",
+        "074",
+        "075",
+        "076"
+      ],
+      "live_http_status": 200,
+      "live_title": "제76장　본처"
     },
-    "remaining_translation": "070–085, 089–098, 100–104; then current-source review of 000–055, 086, 099 and all source-changed works",
+    "remaining_translation": "077–085, 089–098, 100–104; then current-source review of 000–055, 061, 073, 086, 099 and all source-changed works",
     "later_review": [
       "000–055",
       "086",
