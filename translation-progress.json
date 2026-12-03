@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "34e59670ef575c73ae5f99adad4e55171f6a5fc8",
-  "next_chapter": "074",
+  "next_chapter": "075",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -886,8 +886,14 @@
       "id": "074",
       "source": "074-卷11-章74-三日.md",
       "source_sha256": "3ab6e81712df77d94946d13b73105634c843725b9f3de77e662f760f40fd0b05",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/074-제74장-사흘.md",
+      "status": "reviewed",
+      "source_commit": "34e59670ef575c73ae5f99adad4e55171f6a5fc8",
+      "source_path": "正文/074-卷11-章74-三日.md",
+      "translation_sha256": "28a25a79be9db51f9d6be092fcb59340ee461735638bb951449e0975638580a1",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/074.json"
     },
     {
       "id": "075",
