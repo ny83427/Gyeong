@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "085",
+  "next_chapter": "089",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -1029,8 +1029,14 @@
       "id": "085",
       "source": "085-卷12-章85-净风.md",
       "source_sha256": "5c10f5090c921c25fa7c95fae07e8f62ae3aff8cfd4924bc60493ea47d180567",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/085-제85장-정풍.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/085-卷12-章85-净风.md",
+      "translation_sha256": "b910585c1ff17cc3d13cf411d08d8afd48eca6a4920ba4a394ff06444b90c6e8",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/085.json"
     },
     {
       "id": "086",
