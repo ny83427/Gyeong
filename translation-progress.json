@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "076",
+  "next_chapter": "077",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -912,8 +912,14 @@
       "id": "076",
       "source": "076-卷11-章76-本处.md",
       "source_sha256": "00e2d7f8f113e69741d3f6e83f3f1b0dc6f4eedd57bf21b4bab2c054a5037cb9",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/076-제76장-본처.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/076-卷11-章76-本处.md",
+      "translation_sha256": "3a48cd0a041d895bc80c20873260024966246301b6b286912e15ff321ca2a8ef",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/076.json"
     },
     {
       "id": "077",
