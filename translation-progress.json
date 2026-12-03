@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "077",
+  "next_chapter": "078",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -925,8 +925,14 @@
       "id": "077",
       "source": "077-卷12-章77-降诞.md",
       "source_sha256": "02723c4db6ed482524660a7c38db77ca5feb822ca047f9f892f708aa06d33abe",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/077-제77장-탄생.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/077-卷12-章77-降诞.md",
+      "translation_sha256": "39e7ba5c554b28c7d29b9d33b7926ab8bc5c767135248002490d6d6390397261",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/077.json"
     },
     {
       "id": "078",
