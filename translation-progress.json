@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "079",
+  "next_chapter": "080",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -951,8 +951,14 @@
       "id": "079",
       "source": "079-卷12-章79-莫贺延碛.md",
       "source_sha256": "e8593e2e9ce8c0fdc544330602e41b784eff8ca159be4ea71aeaa531f4437705",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/079-제79장-막하연적.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/079-卷12-章79-莫贺延碛.md",
+      "translation_sha256": "4d8d1ad2ec89738973caa5899c7388202e0578ab699196217a53f4ce01de3ad4",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/079.json"
     },
     {
       "id": "080",
