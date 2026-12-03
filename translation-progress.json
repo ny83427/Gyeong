@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "084",
+  "next_chapter": "085",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -1016,8 +1016,14 @@
       "id": "084",
       "source": "084-卷12-章84-萨朗.md",
       "source_sha256": "d77cf2809bb0cd728e1b589e9c1979a92dfd276aea260917e4eb4716d878811d",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/084-제84장-사랑.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/084-卷12-章84-萨朗.md",
+      "translation_sha256": "ba4a414d2835d823ca844105cccd809cc0d6265638d411ac9f7f92bde31d2658",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/084.json"
     },
     {
       "id": "085",
