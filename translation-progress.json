@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "078",
+  "next_chapter": "079",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -937,9 +937,15 @@
     {
       "id": "078",
       "source": "078-卷12-章78-莫高窟.md",
-      "source_sha256": "b9608a7baa5062423a0102d4fa6e28bdbd01aede2a23cf3a125ae3c40ce78b85",
-      "translation": null,
-      "status": "pending"
+      "source_sha256": "1689fb99527106efed7198fb08ae63320b1debede6c147c57a256e37591bdbe6",
+      "translation": "text/078-제78장-막고굴.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/078-卷12-章78-莫高窟.md",
+      "translation_sha256": "c6df552987fbb0715821193b576e8e20b67fb045bf3b1288842df6824a72a970",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/078.json"
     },
     {
       "id": "079",
