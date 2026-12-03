@@ -1,18 +1,18 @@
 {
-  "status": "released",
+  "status": "running",
   "batch": [
-    "070",
-    "071",
-    "072",
-    "073",
-    "074",
-    "075",
-    "076"
+    "077",
+    "078",
+    "079",
+    "080",
+    "081",
+    "082",
+    "083"
   ],
-  "started_at": "2026-12-02T19:37:56Z",
-  "expires_at": "2026-12-03T07:37:56Z",
+  "started_at": "2026-12-03T07:35:39.952Z",
+  "expires_at": "2026-12-03T19:35:39.952Z",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
   "checkpoint": "076",
   "next_chapter": "077",
-  "released_at": "2026-12-03T05:52:22Z"
+  "released_at": null
 }
