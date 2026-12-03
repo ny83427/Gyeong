@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "081",
+  "next_chapter": "082",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -977,8 +977,14 @@
       "id": "081",
       "source": "081-卷12-章81-四娘.md",
       "source_sha256": "2563ba77174484dfc083e22bd01fc8cd5557edbeaf3efe559842993f94926fc7",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/081-제81장-사낭.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/081-卷12-章81-四娘.md",
+      "translation_sha256": "e7b4f646b23d1c51bd752a971f37339291d5faa2159e071bae0edfe7fd7ff2ec",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/081.json"
     },
     {
       "id": "082",
