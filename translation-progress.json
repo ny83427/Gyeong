@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
-  "source_commit": "34e59670ef575c73ae5f99adad4e55171f6a5fc8",
-  "next_chapter": "075",
+  "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+  "next_chapter": "076",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -899,8 +899,14 @@
       "id": "075",
       "source": "075-卷11-章75-埋碑.md",
       "source_sha256": "fd6c9ebc9dcbc8b6094b046498a057450e27541a52edcfa902ad36d139fbb621",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/075-제75장-비를-묻다.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/075-卷11-章75-埋碑.md",
+      "translation_sha256": "bedfd167773bc1845cf3d8e30ade52f303c805e83dd983cea73f83d8e792bd2c",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/075.json"
     },
     {
       "id": "076",
@@ -1134,15 +1140,17 @@
       "042, 043, 044 and 054 changed at source commit 71df2d9687cbb6fb0a62908873b2873439b382c0",
       "043 and 044 changed again at source commit 70e6182904baeec4677929846d27ed1a5d33b0ec",
       "051 and 054 changed at source commit 34e59670ef575c73ae5f99adad4e55171f6a5fc8",
-      "any chapters or appendices changed during translation"
+      "any chapters or appendices changed during translation",
+      "048, 061 and 073 changed at source commit e41a41828a080d0e2115a3d1c9413b7cb41f91f0"
     ]
   },
   "source_change_check": {
-    "previous_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
-    "checked_commit": "34e59670ef575c73ae5f99adad4e55171f6a5fc8",
+    "previous_commit": "34e59670ef575c73ae5f99adad4e55171f6a5fc8",
+    "checked_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
     "changed_novel_chapters": [
-      "051",
-      "054"
+      "048",
+      "061",
+      "073"
     ]
   }
 }

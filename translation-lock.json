@@ -11,8 +11,8 @@
   ],
   "started_at": "2026-12-02T19:37:56Z",
   "expires_at": "2026-12-03T07:37:56Z",
-  "source_commit": "34e59670ef575c73ae5f99adad4e55171f6a5fc8",
-  "checkpoint": "074",
-  "next_chapter": "075",
+  "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+  "checkpoint": "075",
+  "next_chapter": "076",
   "released_at": null
 }
