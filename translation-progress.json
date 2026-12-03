@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
-  "source_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
-  "next_chapter": "073",
+  "source_commit": "34e59670ef575c73ae5f99adad4e55171f6a5fc8",
+  "next_chapter": "074",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -873,8 +873,14 @@
       "id": "073",
       "source": "073-卷11-章73-阿奴.md",
       "source_sha256": "de7f91e4e9623aaff7ac44007e42419534623788b74938ed52da024e23b63d6a",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/073-제73장-아노.md",
+      "status": "reviewed",
+      "source_commit": "34e59670ef575c73ae5f99adad4e55171f6a5fc8",
+      "source_path": "正文/073-卷11-章73-阿奴.md",
+      "translation_sha256": "24bc7d3f53f0895d9e81bd2ccc3fa57c722679ab8fb6919363e80981c1c3dff8",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/073.json"
     },
     {
       "id": "074",
@@ -1121,15 +1127,16 @@
       "078 and 080 changed at source commit 86b793a5ce1d28418086eb484953f703ce850c77",
       "042, 043, 044 and 054 changed at source commit 71df2d9687cbb6fb0a62908873b2873439b382c0",
       "043 and 044 changed again at source commit 70e6182904baeec4677929846d27ed1a5d33b0ec",
+      "051 and 054 changed at source commit 34e59670ef575c73ae5f99adad4e55171f6a5fc8",
       "any chapters or appendices changed during translation"
     ]
   },
   "source_change_check": {
-    "previous_commit": "71df2d9687cbb6fb0a62908873b2873439b382c0",
-    "checked_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
+    "previous_commit": "70e6182904baeec4677929846d27ed1a5d33b0ec",
+    "checked_commit": "34e59670ef575c73ae5f99adad4e55171f6a5fc8",
     "changed_novel_chapters": [
-      "043",
-      "044"
+      "051",
+      "054"
     ]
   }
 }
