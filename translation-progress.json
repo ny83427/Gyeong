@@ -1153,45 +1153,43 @@
   ],
   "last_batch": {
     "chapters": [
-      "070",
-      "071",
-      "072",
-      "073",
-      "074",
-      "075",
-      "076"
+      "077",
+      "078",
+      "079",
+      "080",
+      "081",
+      "082",
+      "083"
     ],
     "status": "reviewed_and_published",
     "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-    "publish_commit": "2377a4dd9650fdf6eb78c61efd805e7e3c47b9aa",
+    "publish_commit": "49f376ba7f0303a9fc7571fe0683e8547e1d7534",
     "pages_workflow": null,
-    "pages_url": "https://ny83427.github.io/Gyeong/076.html",
+    "pages_url": "https://ny83427.github.io/Gyeong/083.html",
     "site_checks": {
-      "chapter_pages": 79,
+      "chapter_pages": 86,
+      "html_pages_including_index": 87,
       "broken_internal_links": 0,
       "navigation_checked": [
-        "070",
-        "071",
-        "072",
-        "073",
-        "074",
-        "075",
-        "076"
+        "077",
+        "078",
+        "079",
+        "080",
+        "081",
+        "082",
+        "083"
       ],
-      "live_http_status": 200,
-      "live_title": "제76장　본처"
+      "live_http_status": null,
+      "live_title": null
     },
-    "remaining_translation": "077–085, 089–098, 100–104; then current-source review of 000–055, 061, 073, 086, 099 and all source-changed works",
+    "remaining_translation": "084–085, 089–098, 100–104; then current-source review of 000–055, 061, 073, 086, 099 and all source-changed works",
     "later_review": [
       "000–055",
+      "061",
+      "073",
       "086",
       "099",
-      "078 and 080 changed at source commit 86b793a5ce1d28418086eb484953f703ce850c77",
-      "042, 043, 044 and 054 changed at source commit 71df2d9687cbb6fb0a62908873b2873439b382c0",
-      "043 and 044 changed again at source commit 70e6182904baeec4677929846d27ed1a5d33b0ec",
-      "051 and 054 changed at source commit 34e59670ef575c73ae5f99adad4e55171f6a5fc8",
-      "any chapters or appendices changed during translation",
-      "048, 061 and 073 changed at source commit e41a41828a080d0e2115a3d1c9413b7cb41f91f0"
+      "any chapters or appendices changed during translation"
     ]
   },
   "source_change_check": {
