@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "082",
+  "next_chapter": "083",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -990,8 +990,14 @@
       "id": "082",
       "source": "082-卷12-章82-王舍城.md",
       "source_sha256": "1ff189460d38ae959cdd3707dd83065f0c8f5ee6c419aa3445508dfe8d3a97b8",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/082-제82장-왕사성.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/082-卷12-章82-王舍城.md",
+      "translation_sha256": "1900d6c397e05e806b10a6dc5a6111f737f3676390c30e9e13ba9b647db88d65",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/082.json"
     },
     {
       "id": "083",
