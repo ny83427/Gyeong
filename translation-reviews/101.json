@@ -3,7 +3,7 @@
   "status": "reviewed",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
   "source_sha256": "8dc72379c49ceb81becefb45144fab4bde87a8f3110e98a5d5936083083480c5",
-  "translation_sha256": "1561f3eed68e2ef684b52e476516cd1dcaeeeda003d08f1d9583c6db18724e37",
+  "translation_sha256": "8dfba59470754264e83c19429b030d952f92a5a2d24359832177ce50469cee85",
   "source_verified": true,
   "coverage_checked": true,
   "semantic_reviewed": true,
@@ -11,7 +11,7 @@
   "total_units": 42,
   "notes": [
     "All 42 source and translation blocks align in order; 11 headings, 73 Markdown-table lines, eight map captions, route lists, notes and revision metadata are retained.",
-    "All eight SVG reference targets are byte-identical to the source, preserving media relationships without translating or recreating the map assets.",
+    "All eight SVG asset basenames and display relationships are preserved; references use commit-pinned raw source URLs so the Korean Pages site can render the original maps without copying or recreating binary assets.",
     "Semantically checked all eight map narratives, dated itinerary points, chapter references and 71-row place table; historical place names and modern locations follow the established Korean glossary."
   ],
   "units": [
@@ -43,7 +43,7 @@
     {
       "id": "101-006",
       "source_sha256": "2cb124f383c4290bdad1740cf7bf0c8a86bda65413dd6da0fc889212f49f918f",
-      "translation_sha256": "b012a258237f09fa0696f70526243068b7c7a25029c16b4da950402152075aaa"
+      "translation_sha256": "fe782d96bfd7a29ac4ff354ef2e955c2ffd8e8881668104d9d3753a7115ea7b7"
     },
     {
       "id": "101-007",
@@ -63,7 +63,7 @@
     {
       "id": "101-010",
       "source_sha256": "ffd1b83699e3bc434be24321efd20a407eca8bdf593ff3bf4efe946e9e68a9bd",
-      "translation_sha256": "613756998b3528ae25f0fcf66da4ff3f88f17d442c6f9b0c826257cd1119b408"
+      "translation_sha256": "4494f032d23fe954691ae8bd77ab9da1582e2004dd0593a0134080adae0aec67"
     },
     {
       "id": "101-011",
@@ -83,7 +83,7 @@
     {
       "id": "101-014",
       "source_sha256": "9bbf49b1780854784f0fdcc3eadb9d8f4455228df06f503b7508d7462601f363",
-      "translation_sha256": "b1d7715819c46d7572fdef1a94f800df15237e57733bca401b073877e076b63c"
+      "translation_sha256": "062bf0aaabc57ad625c18df4492463675dda3804933437f5bb70e5112a3a43b9"
     },
     {
       "id": "101-015",
@@ -103,7 +103,7 @@
     {
       "id": "101-018",
       "source_sha256": "fcd0f3d644e4fb19f9d5a0b991f0f7de4f81dde6258d0275cc1949f47b12524b",
-      "translation_sha256": "d14d33966b283888fdd4808e611cabda46f5447d92d21d77b7f10bde89d603b0"
+      "translation_sha256": "9b76a6f713070cb171b0094cb9d1a6228050cc8d85ebe6479c9099de274c3496"
     },
     {
       "id": "101-019",
@@ -123,7 +123,7 @@
     {
       "id": "101-022",
       "source_sha256": "0b690820d6a59f53275b2e494aa6637c011776a00562bc7d197fc2285305e6af",
-      "translation_sha256": "aae303f8144370920ffadbc9f7ffb2f491ee45847ff856d85b93eaa67b92353b"
+      "translation_sha256": "c988b9f85b0083cf95c0ecbb7ad8d7cbce7a0124306a770a150fe896e5a29d1d"
     },
     {
       "id": "101-023",
@@ -143,7 +143,7 @@
     {
       "id": "101-026",
       "source_sha256": "6b8da5662f9977f1d2ae605bd76cb7447943829db76d638ecd612947e43cdc52",
-      "translation_sha256": "29765322f49286019267aaa3aa958a8805bcb0061892216751928b231b30f492"
+      "translation_sha256": "15244dd0a50b7d403e16bcf8e9a96d9217277de9b1bb0b15279d133bfeed99e1"
     },
     {
       "id": "101-027",
@@ -163,7 +163,7 @@
     {
       "id": "101-030",
       "source_sha256": "98177f8e0275559a260acbf46caa57b0433cc14ad8194f8a19203f3ba3fe2d11",
-      "translation_sha256": "b741b6ff8341af3ec3efaa4a42f4327202589f8ae7f3277961afcb418b10f3d3"
+      "translation_sha256": "7b6c29dac53e8856a688a47573b60f828bb9c423417a553ded64f02414b1c293"
     },
     {
       "id": "101-031",
@@ -183,7 +183,7 @@
     {
       "id": "101-034",
       "source_sha256": "274b19f75d8639a24a82316686b7e266ca889254404d18f3b31485674b8caa15",
-      "translation_sha256": "e8a7f7a3c3e5926cfaf530394eee9d9a386f02a08da798e87da7427587c01e54"
+      "translation_sha256": "6085b2e2c0b148ee413c688980b799df1b7f4a161bed57cd751b7e6575600bb4"
     },
     {
       "id": "101-035",

@@ -1203,7 +1203,7 @@
       "status": "reviewed",
       "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
       "source_path": "正文/101-附录12-地图.md",
-      "translation_sha256": "1561f3eed68e2ef684b52e476516cd1dcaeeeda003d08f1d9583c6db18724e37",
+      "translation_sha256": "8dfba59470754264e83c19429b030d952f92a5a2d24359832177ce50469cee85",
       "coverage_checked": true,
       "semantic_reviewed": true,
       "review_record": "translation-reviews/101.json"
@@ -1237,45 +1237,47 @@
   ],
   "last_batch": {
     "chapters": [
-      "084",
-      "085",
-      "089",
-      "090",
-      "091",
-      "092",
-      "093"
+      "094",
+      "095",
+      "096",
+      "097",
+      "098",
+      "100",
+      "101"
     ],
-    "status": "reviewed_and_published",
+    "status": "reviewed_and_built",
     "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-    "publish_commit": "75ef3ff80a0d6f9a7f8b64ed70f5acdeb1d211d8",
-    "pages_workflow": "https://github.com/ny83427/Gyeong/actions/runs/47292409189",
-    "pages_url": "https://ny83427.github.io/Gyeong/093.html",
+    "publish_commit": null,
+    "pages_workflow": null,
+    "pages_url": "https://ny83427.github.io/Gyeong/101.html",
     "site_checks": {
-      "chapter_pages": 93,
-      "html_pages_including_index": 94,
+      "chapter_pages": 100,
+      "html_pages_including_index": 101,
+      "local_refs_checked": 803,
       "broken_internal_links": 0,
       "navigation_checked": [
-        "084",
-        "085",
-        "086",
-        "089",
-        "090",
-        "091",
-        "092",
-        "093"
+        "093",
+        "094",
+        "095",
+        "096",
+        "097",
+        "098",
+        "099",
+        "100",
+        "101"
       ],
       "index_main_count": "85 / 85",
-      "live_http_status": 200,
-      "live_title": "부록 5　경교비 5: 빈례와 정관조의 외래 종교 | 경(景)"
+      "source_map_assets_linked": 8
     },
-    "remaining_translation": "094–098, 100–104; then current-source review of 000–055, 061, 073, 086, 099 and all source-changed works",
+    "remaining_translation": "102–104; then current-source review of 000–013, 042–044, 054, 086, 099 and all source-changed works",
     "later_review": [
-      "000–055",
-      "061",
-      "073",
+      "000–013",
+      "042–044",
+      "054",
       "086",
       "099",
-      "any chapters or appendices changed during translation"
+      "048, 061 and 073 source changes",
+      "any works changed during translation"
     ]
   },
   "source_change_check": {
