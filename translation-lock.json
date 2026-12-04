@@ -1,20 +1,13 @@
 {
-  "status": "released",
+  "status": "active",
   "batch": [
-    "094",
-    "095",
-    "096",
-    "097",
-    "098",
-    "100",
-    "101"
+    "102",
+    "103",
+    "104"
   ],
-  "started_at": "2026-12-04T09:34:34Z",
-  "expires_at": "2026-12-04T18:30:00Z",
-  "resumed_at": "2026-12-04T13:40:37Z",
+  "started_at": "2026-12-04T19:40:00Z",
+  "expires_at": "2026-12-04T23:40:00Z",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
   "checkpoint": "101",
-  "next_chapter": "102",
-  "released_at": "2026-12-04T14:14:00Z",
-  "publish_commit": "0703dd926c977c48315109b65604ce4d107f0afc"
+  "next_chapter": "102"
 }
