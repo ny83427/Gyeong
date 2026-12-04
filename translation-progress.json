@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "092",
+  "next_chapter": "093",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -1088,8 +1088,14 @@
       "id": "092",
       "source": "092-附录4-景教碑之四-碑中人物考.md",
       "source_sha256": "dcc5073e6777c233c9c03ed445e60de5748cba706ce84b3653d43f1f52c66d24",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/092-부록4-경교비-넷째-비문-인물-고찰.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/092-附录4-景教碑之四-碑中人物考.md",
+      "translation_sha256": "bfd8fdd1e4a271a9693133022a4c68500f85a4d0bbdee594b1a1965bedd7af85",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/092.json"
     },
     {
       "id": "093",
