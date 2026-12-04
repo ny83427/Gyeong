@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "000",
+  "next_chapter": "001",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -9,7 +9,13 @@
       "source": "000-序章-出土.md",
       "source_sha256": "c4ce2be594e69e3ca70efcb203eed85ffa0fb00fd62131b045b5be780caef0ca",
       "translation": "text/000-서장-출토.md",
-      "status": "existing_needs_source_review"
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/000-序章-出土.md",
+      "translation_sha256": "e8c7a0faeeb4ba8e58114a1ce8cddefd1f730f3ef85de72cea1ebac0cd88a019",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/000.json"
     },
     {
       "id": "001",
