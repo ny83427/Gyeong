@@ -1259,10 +1259,10 @@
       "103",
       "104"
     ],
-    "status": "reviewed_and_built",
+    "status": "reviewed_and_published",
     "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-    "publish_commit": null,
-    "pages_workflow": null,
+    "publish_commit": "d0b54a717477e60d1d3c7e01d0b3451790d2d2ed",
+    "pages_workflow": "https://github.com/ny83427/Gyeong/actions/runs/47412592173",
     "pages_url": "https://ny83427.github.io/Gyeong/104.html",
     "site_checks": {
       "chapter_pages": 103,
@@ -1280,8 +1280,15 @@
       "appendix_103_source_iframe": true,
       "appendix_104_source_images_linked": 44,
       "appendix_104_video_embeds": 2,
-      "pages_workflow_conclusion": null,
-      "live_http_status": null
+      "pages_workflow_conclusion": "success",
+      "live_http_status": 200,
+      "live_index_main_count": "85 / 85",
+      "live_chapter": "104",
+      "live_title": "부록 15　삼위몽도찬 | 경(景)",
+      "live_appendix_104_source_images_linked": 44,
+      "live_appendix_104_video_embeds": 2,
+      "live_previous_chapter": "103.html",
+      "live_contents_link": "index.html#contents"
     },
     "remaining_translation": "Current-source review of 000–013, 042–044, 054, 086, 099, source-changed 048, 061 and 073, and any later source changes",
     "later_review": [

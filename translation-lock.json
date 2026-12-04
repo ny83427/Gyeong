@@ -1,5 +1,5 @@
 {
-  "status": "publishing",
+  "status": "released",
   "batch": [
     "102",
     "103",
@@ -9,5 +9,7 @@
   "expires_at": "2026-12-04T23:40:00Z",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
   "checkpoint": "104",
-  "next_chapter": "000"
+  "next_chapter": "000",
+  "released_at": "2026-12-04T19:52:43Z",
+  "publish_commit": "d0b54a717477e60d1d3c7e01d0b3451790d2d2ed"
 }
