@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "096",
+  "next_chapter": "097",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -1140,8 +1140,14 @@
       "id": "096",
       "source": "096-附录8-东方教会历任牧首.md",
       "source_sha256": "cbc673c0fbdc0e0059af51c64a23469775d346d5779b57116cd8c3d31f51d13e",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/096-부록8-동방교회-역대-총대주교.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/096-附录8-东方教会历任牧首.md",
+      "translation_sha256": "e13e8569d7e5b737cf02b30ac96cf3d152501b54caa675fc5382bf223cb9f39c",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/096.json"
     },
     {
       "id": "097",
