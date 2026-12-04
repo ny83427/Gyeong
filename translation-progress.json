@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "095",
+  "next_chapter": "096",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -1127,8 +1127,14 @@
       "id": "095",
       "source": "095-附录7-年表.md",
       "source_sha256": "f862f86b75f2f67bd08f34f9711dcfa0c897e4e3622bcb43b7820d42e366a5ca",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/095-부록7-연표.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/095-附录7-年表.md",
+      "translation_sha256": "04b600927eb008c7259df4648a93cb73c116b8c44d88d095249165082924a537",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/095.json"
     },
     {
       "id": "096",

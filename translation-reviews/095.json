@@ -1,0 +1,104 @@
+{
+  "id": "095",
+  "status": "reviewed",
+  "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+  "source_sha256": "f862f86b75f2f67bd08f34f9711dcfa0c897e4e3622bcb43b7820d42e366a5ca",
+  "translation_sha256": "04b600927eb008c7259df4648a93cb73c116b8c44d88d095249165082924a537",
+  "source_verified": true,
+  "coverage_checked": true,
+  "semantic_reviewed": true,
+  "completed_units": 17,
+  "total_units": 17,
+  "notes": [
+    "All 17 source and translation blocks align in order; the complete 94-line chronology table, 21 numbered references, source cross-check notes and revision metadata are retained.",
+    "Compared all chronology rows cell by cell for Gregorian years, reign titles, Church of the East events, Tang and later historical events, fictional chronology, volume/chapter references, uncertainty markers and date ranges.",
+    "Manually restored the initially missed 751 Talas row during coverage review and standardized recurring patriarchal, ecclesiastical and Tang historical names in the glossary."
+  ],
+  "units": [
+    {
+      "id": "095-001",
+      "source_sha256": "bdf5719424e865eb711779a31408c38adf9a03d07b1481aabe05898c449076ce",
+      "translation_sha256": "9a511139fdac9ed18aec43c38b83ffd4424defae91d12bfce0a232dcef6cee13"
+    },
+    {
+      "id": "095-002",
+      "source_sha256": "3dcfeb4c490ef74024d0845f54070164c8e45c68a7792550a91fa1df45f5becf",
+      "translation_sha256": "5b6c0b318d0f7c6e38c411bc852b678cd1ceaa8a0feb82d996a08b9a53d56f9f"
+    },
+    {
+      "id": "095-003",
+      "source_sha256": "c10f62c6d9c9bd39986c10a424f023c83c4c59ab08ffdfc839f356084bfe07b9",
+      "translation_sha256": "82726fc2e9dd3baedc9a7c647cb9e9b97bd8a137579800bf259194c713c1ef95"
+    },
+    {
+      "id": "095-004",
+      "source_sha256": "b637bfc8c493cf77cf547c6160e4bc98ebf64b1e5e4740b894c74857f49d6f72",
+      "translation_sha256": "54308f6c69b75dcbbb9606d8d1d43e3ca6331484c7a3248ad6cef16560ba3e84"
+    },
+    {
+      "id": "095-005",
+      "source_sha256": "7d5d5b94be87abefe6ae558bd60ddd47af33e272e3c31f600d84ba2daa59320f",
+      "translation_sha256": "908f51117d000df86ea2a5725903d48fa6fbc4378e7a1aa579f3e6301521ba99"
+    },
+    {
+      "id": "095-006",
+      "source_sha256": "ff6215002e2945d710bcca065d0f8b208b3c5433dbb385172ad6d6318c73e608",
+      "translation_sha256": "4812b69b39b46e3dee1041bd57f86f6c0344b234482eb60125d89cafc644f05a"
+    },
+    {
+      "id": "095-007",
+      "source_sha256": "cddf810def80017765e1876e4f1c0012ebc98d6f178a24ba4e1687ca1c928a28",
+      "translation_sha256": "c5e198e2b2dd761bcb509b9b2bd3b926ae9e44c2344145d7af3b79726aaca975"
+    },
+    {
+      "id": "095-008",
+      "source_sha256": "4ddfc2e182a6749d16502aea2359d15a12a874d6439e8cf56146319ea5fe94ff",
+      "translation_sha256": "29e211f0c9898c2fc6922338db635ee1352efb731172d239e9c0544dc514b322"
+    },
+    {
+      "id": "095-009",
+      "source_sha256": "44e9da91229d379aa78a890166e55be04cee2d26486465474f1d84d8c988a722",
+      "translation_sha256": "7921dcf9ebd21aa73f7afefd85914a9a197b91df219114f505bcdd20ad01a9fa"
+    },
+    {
+      "id": "095-010",
+      "source_sha256": "02da81d90dc4544ec487a265de085a98753b6e8e813f30140e6c76d088ab4baa",
+      "translation_sha256": "76baee8931af4179ab8765ab8bb602e17a217841735b8d4f4acf311b889096f0"
+    },
+    {
+      "id": "095-011",
+      "source_sha256": "5938a6b46b3123d02a2998881ca15fe92dbd4189c7d81a331b0a7596933e4094",
+      "translation_sha256": "f2fc0b44017675376030f70e89ba48bf917193a0cb7d3ffd54400c30997fc168"
+    },
+    {
+      "id": "095-012",
+      "source_sha256": "6a251227f0046d554c9921741c1ae2423c3737d18db5ede5f14600fbde3cd20d",
+      "translation_sha256": "66b52d7ea6d4471ce78ada392896963792bdc45d9ad87fac36fe8cb831d13b05"
+    },
+    {
+      "id": "095-013",
+      "source_sha256": "c8bea5d97cf5f5503d2b5c25f54a5eedddeb11c86e2171fc2efc9ef157850cf8",
+      "translation_sha256": "930e8f02fe650f9911ad745746cadbc4a0e78b69b00d0142f5860fb41af912bb"
+    },
+    {
+      "id": "095-014",
+      "source_sha256": "51ab46a7ab8ab8b2b6704d758a96af8b9d0b13697c4fd2a56f266e0f17594fc2",
+      "translation_sha256": "fa23688f936c14c0ac882eb36cb49f3dc082ccc3ab2292225834d6e1efe8fab9"
+    },
+    {
+      "id": "095-015",
+      "source_sha256": "51c072a523fe7a9984020071751c1d64544ada9de8cee2c8337bd28190ae0d23",
+      "translation_sha256": "07be20355d619a35f60d5bffe7e4c6e44ea7074e0c8b81e430f7ad716226536d"
+    },
+    {
+      "id": "095-016",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "id": "095-017",
+      "source_sha256": "6e3c453d3c387f14ba2e6a0ca745028437cb431bcf7932dfb8d70729b33f077a",
+      "translation_sha256": "fe55a48c2363abb6000161783d48cdcc66306cc14d4a0d4664cbd7fb15ee124c"
+    }
+  ]
+}
