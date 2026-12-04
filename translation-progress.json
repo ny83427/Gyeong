@@ -1195,36 +1195,38 @@
   ],
   "last_batch": {
     "chapters": [
-      "077",
-      "078",
-      "079",
-      "080",
-      "081",
-      "082",
-      "083"
+      "084",
+      "085",
+      "089",
+      "090",
+      "091",
+      "092",
+      "093"
     ],
     "status": "reviewed_and_published",
     "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-    "publish_commit": "49f376ba7f0303a9fc7571fe0683e8547e1d7534",
-    "pages_workflow": "not_configured_branch_source_live_verified",
-    "pages_url": "https://ny83427.github.io/Gyeong/083.html",
+    "publish_commit": "75ef3ff80a0d6f9a7f8b64ed70f5acdeb1d211d8",
+    "pages_workflow": "https://github.com/ny83427/Gyeong/actions/runs/47292409189",
+    "pages_url": "https://ny83427.github.io/Gyeong/093.html",
     "site_checks": {
-      "chapter_pages": 86,
-      "html_pages_including_index": 87,
+      "chapter_pages": 93,
+      "html_pages_including_index": 94,
       "broken_internal_links": 0,
       "navigation_checked": [
-        "077",
-        "078",
-        "079",
-        "080",
-        "081",
-        "082",
-        "083"
+        "084",
+        "085",
+        "086",
+        "089",
+        "090",
+        "091",
+        "092",
+        "093"
       ],
+      "index_main_count": "85 / 85",
       "live_http_status": 200,
-      "live_title": "제83장　금빛 침 | 경(景)"
+      "live_title": "부록 5　경교비 5: 빈례와 정관조의 외래 종교 | 경(景)"
     },
-    "remaining_translation": "084–085, 089–098, 100–104; then current-source review of 000–055, 061, 073, 086, 099 and all source-changed works",
+    "remaining_translation": "094–098, 100–104; then current-source review of 000–055, 061, 073, 086, 099 and all source-changed works",
     "later_review": [
       "000–055",
       "061",
