@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "103",
+  "next_chapter": "104",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -1225,8 +1225,14 @@
       "id": "103",
       "source": "103-附录14-走进大秦寺.md",
       "source_sha256": "a9129018dd9ba79c69d0a80645148b04af28f5fb1f8860fb252061845b1618bd",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/103-부록14-대진사-속으로.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/103-附录14-走进大秦寺.md",
+      "translation_sha256": "0e30b041c9b9f61520b237adcac1cb6075d2b42ba57756b0530409d18b358fc1",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/103.json"
     },
     {
       "id": "104",
