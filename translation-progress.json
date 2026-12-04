@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "097",
+  "next_chapter": "098",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -1152,9 +1152,15 @@
     {
       "id": "097",
       "source": "097-附录9-景教术语对照.md",
-      "source_sha256": "546d822f57f2354e80359869086e3cf32ccb26706adeb9f30bdf4f50a0950dd4",
-      "translation": null,
-      "status": "pending"
+      "source_sha256": "8e817e050d1e6e6dd67a6d41a6946007a2ee7d9ddaed101f56e4b580c3e5b310",
+      "translation": "text/097-부록9-경교-용어-대조.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/097-附录9-景教术语对照.md",
+      "translation_sha256": "0aa46dc8e7d583b2a42cea4c6fd537546d4a5814df72960e64d2e6d41f9f3926",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/097.json"
     },
     {
       "id": "098",
