@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "093",
+  "next_chapter": "094",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -1101,8 +1101,14 @@
       "id": "093",
       "source": "093-附录5-景教碑之五-宾礼与贞观朝的外来宗教.md",
       "source_sha256": "a300cff351b1227f7de919d2f73894389017bca756ff3d7bfdcab21661949bc0",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/093-부록5-경교비-다섯째-빈례와-정관조의-외래종교.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/093-附录5-景教碑之五-宾礼与贞观朝的外来宗教.md",
+      "translation_sha256": "b64af44c31f23d8e47cc6813aa938b539bb505372b58c1525c2aaa2162f1efe5",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/093.json"
     },
     {
       "id": "094",

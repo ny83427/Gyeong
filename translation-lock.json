@@ -10,9 +10,9 @@
     "093"
   ],
   "started_at": "2026-12-03T21:35:55Z",
-  "expires_at": "2026-12-04T19:39:52Z",
+  "expires_at": "2026-12-04T19:45:25Z",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "checkpoint": "092",
-  "next_chapter": "093",
+  "checkpoint": "093",
+  "next_chapter": "094",
   "released_at": null
 }
