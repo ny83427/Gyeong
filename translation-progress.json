@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "101",
+  "next_chapter": "102",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -1199,8 +1199,14 @@
       "id": "101",
       "source": "101-附录12-地图.md",
       "source_sha256": "8dc72379c49ceb81becefb45144fab4bde87a8f3110e98a5d5936083083480c5",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/101-부록12-지도.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/101-附录12-地图.md",
+      "translation_sha256": "1561f3eed68e2ef684b52e476516cd1dcaeeeda003d08f1d9583c6db18724e37",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/101.json"
     },
     {
       "id": "102",
