@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "090",
+  "next_chapter": "091",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -1062,8 +1062,14 @@
       "id": "090",
       "source": "090-附录2-景教碑之二-译文对照.md",
       "source_sha256": "825156bbc7d200f9e4e9e5e40e80d187a6d077fbcae9535bcfd8847a8512986d",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/090-부록2-경교비-둘째-번역-대조.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/090-附录2-景教碑之二-译文对照.md",
+      "translation_sha256": "ad80f537e1bfb4df39a35607f060dcc543f2f5769735e4a56b46c4030167e857",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/090.json"
     },
     {
       "id": "091",
