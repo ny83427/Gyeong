@@ -1,0 +1,94 @@
+{
+  "id": "102",
+  "status": "reviewed",
+  "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+  "source_sha256": "1e2ddb2b399aacfd1f8e672755dcb79ec6a4c6e123354a7684e763bd58752915",
+  "translation_sha256": "e94a23b02067ec1903e50e0b4a2efa99becd0f024cb873b5f3da357920643e40",
+  "source_verified": true,
+  "coverage_checked": true,
+  "semantic_reviewed": true,
+  "completed_units": 15,
+  "total_units": 15,
+  "notes": [
+    "All 15 source and translation blocks align in order; four headings, one iframe, route cautions, data credits and revision metadata are retained.",
+    "The interactive map is not translated or recreated; both the standalone link and embedded iframe preserve the original source Pages experience through absolute URLs.",
+    "Semantically checked the Chang'an–Hexi–Xizhou split routes, 850 cutoff, terrain limitations, controls, WebGL requirements and cited route sources."
+  ],
+  "units": [
+    {
+      "id": "102-001",
+      "source_sha256": "75bc4b8ab89a75230099b042d4e1ef6ab4a35151db65bba8a95db12b9ae4b582",
+      "translation_sha256": "d54f3485dd047f641375320a990ac868146303d0be19b4351a5dee6db3cf8f7e"
+    },
+    {
+      "id": "102-002",
+      "source_sha256": "ff786899b160560f547486ae37a8be400e43196969fa36e216058e87d5a1f8ee",
+      "translation_sha256": "ff786899b160560f547486ae37a8be400e43196969fa36e216058e87d5a1f8ee"
+    },
+    {
+      "id": "102-003",
+      "source_sha256": "d3c7fffc8dab94bb1e18b6202443b004ecc87db74097dd7f7f40cba9c3acc7e9",
+      "translation_sha256": "be3317859c596088d7f0f3bb216a7b5812d2668d0b9f9d359ee28ee69d0bfaee"
+    },
+    {
+      "id": "102-004",
+      "source_sha256": "a3aaf03d3170fb8697de562808b19a427404725485930c04bfea8e0800b19e57",
+      "translation_sha256": "220d5792f998ef6bc06a0f8401bef2a99f6d6711586d28352a00ba3bff09a03b"
+    },
+    {
+      "id": "102-005",
+      "source_sha256": "9bb2ffafdac578e065db82e82b3ca108218effba0140d302f32e1738ef517529",
+      "translation_sha256": "cfe2f209700061c92c01f1799ecf05e215adcb56796d412831ca40996281c8d4"
+    },
+    {
+      "id": "102-006",
+      "source_sha256": "5b576c115d835129ac47e4e092658a2923a34daaf9e57d30d533c1c304f971c9",
+      "translation_sha256": "aba034fb990abcb76451a22539991c09179cae3460ef6dd5bee9d1567ad629fa"
+    },
+    {
+      "id": "102-007",
+      "source_sha256": "d032fb536041b9df85a47e312ad9074879ba73403d36401ee6b2d21937fdbf01",
+      "translation_sha256": "9a32baa147c1373fa63b44a0f49a0ad945464bf9492b77d9637ba00aa3fbb8b0"
+    },
+    {
+      "id": "102-008",
+      "source_sha256": "e40efdeeefed80765ddea70c4121532e3be27e0153b9467e7523f2067bd07e8d",
+      "translation_sha256": "043541932afe6e4c7910c5000df91210aba76cb4f6eddb800c868da47275ee89"
+    },
+    {
+      "id": "102-009",
+      "source_sha256": "17af8e178267e291f56d4e9aba5b5a3deb32e49e11b240d3646fbac34a25456e",
+      "translation_sha256": "bca53d500796eeac27f8786b89dd7e2743bba2e7366128344036448f5964702d"
+    },
+    {
+      "id": "102-010",
+      "source_sha256": "9d3d0940a62cde2971bef1e8513cf8dde9ffdc41e5321f28604c679d66980eb7",
+      "translation_sha256": "2bd88206780c086f476519bb21a9a25b387117b90d914b0a86fcbdc8fc9f9a02"
+    },
+    {
+      "id": "102-011",
+      "source_sha256": "7b510d8cf4f93f9d35dffa4bb9c7e4208585b4fb9a7b32b3fffa123d09540b65",
+      "translation_sha256": "101f9af33c2105e7541ec64957aa04ce80d5f1ba2de5076b831160736e7e0cd1"
+    },
+    {
+      "id": "102-012",
+      "source_sha256": "cf3e8e2d93d50a67483e450619f67eb992f47de71c259a85b44554885beac668",
+      "translation_sha256": "e9d37948026ee600d33920a7ea5e959f0b6325936f4e7e88fe3ac310ace75f8a"
+    },
+    {
+      "id": "102-013",
+      "source_sha256": "64b89a51dd1010c35c6ba92b9c0202cee2e0b76bb336903853654de723dc07f4",
+      "translation_sha256": "47648f1e6b4fb3538b5d98563dca8fc215e95d55de7fd3f29125abbf0633ceda"
+    },
+    {
+      "id": "102-014",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "id": "102-015",
+      "source_sha256": "689d34df65d180933a33b7ef11faffc6b2b738dcdd18eafb079fbe081d16404e",
+      "translation_sha256": "ac8e77c8b7ebb2c1e8b265f8f1592305e32eb3bca09e4c1031f6e1bc223e4afb"
+    }
+  ]
+}

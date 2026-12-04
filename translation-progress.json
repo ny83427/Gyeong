@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "102",
+  "next_chapter": "103",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -1212,8 +1212,14 @@
       "id": "102",
       "source": "102-附录13-会昌出走三维路线图.md",
       "source_sha256": "1e2ddb2b399aacfd1f8e672755dcb79ec6a4c6e123354a7684e763bd58752915",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/102-부록13-회창-출주-3D-노선도.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/102-附录13-会昌出走三维路线图.md",
+      "translation_sha256": "e94a23b02067ec1903e50e0b4a2efa99becd0f024cb873b5f3da357920643e40",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/102.json"
     },
     {
       "id": "103",
