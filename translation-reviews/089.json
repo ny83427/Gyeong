@@ -1,0 +1,119 @@
+{
+  "id": "089",
+  "status": "reviewed",
+  "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+  "source_sha256": "2234a97120677be9d8311429b0a8e5c344d1fd19a9bf2716f49b9cf76ab97a5c",
+  "translation_sha256": "335b18e547de60a2d0a93eced85fc15a3ea0ddce4a331eb4777babc4784c9cb2",
+  "source_verified": true,
+  "coverage_checked": true,
+  "semantic_reviewed": true,
+  "completed_units": 20,
+  "total_units": 20,
+  "notes": [
+    "20 source and translation blocks aligned in order; all four sections, one separator, two image captions/references and revision metadata retained.",
+    "Compared Chinese and Korean paragraph by paragraph for names, titles, dates, dimensions, inscription structure, Syriac identities, the stele's burial and rediscovery, and cross-references to appendices 2–5 and 11.",
+    "The two binary images were not recreated; their display relationship is preserved through absolute references to the Chinese edition's published assets."
+  ],
+  "units": [
+    {
+      "id": "089-001",
+      "source_sha256": "6eb9359f5d91c4f405105373cfe2aca94196d65e09db106d3fd2bcfe997f007b",
+      "translation_sha256": "685cf6fe57f28a603eac27cf0ee9dc1952e49595fab35c57eb22ab3cc8d029fe"
+    },
+    {
+      "id": "089-002",
+      "source_sha256": "3aadf253a206d68c2b44fa3f7330de9103288ded30c102f73e2a98fb8a8c83ab",
+      "translation_sha256": "ad2937b454e50b23605a4d8ac7175c38b559609f547786818b1c80e6250e7863"
+    },
+    {
+      "id": "089-003",
+      "source_sha256": "225ec825eed37865d97599163cd228600c3328e5f596c446a355e7ab78b8c5fe",
+      "translation_sha256": "a9ce2ae94c73ca9310e56df844a61be36904ff554fded4892879e1e6bdb4b31f"
+    },
+    {
+      "id": "089-004",
+      "source_sha256": "3a5344ec544924ca7389b4b03f0bc8445ac2ef83c16c6e7d19a382a2c86c1477",
+      "translation_sha256": "e02d0a269360fc0256413850b4ff1a0ea20b63523059bc1033a9c9333201fde8"
+    },
+    {
+      "id": "089-005",
+      "source_sha256": "fd0b62f080d249c5f29a61999cdee793b23e6f86a4c893918c3f47d24807e698",
+      "translation_sha256": "aee1598ae85c5097c730b6aa53ad84acb1ae3be48b4d364d16e4d0ae79ffe26d"
+    },
+    {
+      "id": "089-006",
+      "source_sha256": "305f1135209dc620591b3fcdcf286d0393a9d099f860173432e5cad5c49fdfc1",
+      "translation_sha256": "30c02d2ca04eccd2e6270dc2e79bc0bbbf57109832c899fa1ed01aa22e686df7"
+    },
+    {
+      "id": "089-007",
+      "source_sha256": "98852f19fc88c285a0e65e8530e07fcf16e9f0b94f98866e70a4f3e12242280b",
+      "translation_sha256": "024062a2155d1dfe71bd7645505eefad7ac4b0c0071cde4cb556630e8e6aeaba"
+    },
+    {
+      "id": "089-008",
+      "source_sha256": "d07fe4e7739bf41552defce0d70a37a0596ad1f363d29a2192a8eb85f5372d35",
+      "translation_sha256": "4d0f5707d8972aa87988a178730120a89d69d96a7eb458005d37c62caee573d9"
+    },
+    {
+      "id": "089-009",
+      "source_sha256": "79071b595a519dd0f2eefeae9c6ee12b092c5b8770d8c6b9b9b4c08dd1a2936e",
+      "translation_sha256": "25652ee565995a35689231aacaef8b144d4c6358c7d803ff406d8d75d8c88c63"
+    },
+    {
+      "id": "089-010",
+      "source_sha256": "67c86a97fd583025e9d236dbafa3b7fb211b57684533ebcc761be0cea9e27315",
+      "translation_sha256": "17d1d2312d31e4b142ce51c4bd445b7d2dd6c3133b50eb5b4b62f1bc635afb15"
+    },
+    {
+      "id": "089-011",
+      "source_sha256": "75d20681844fd887d791579a426b39cdef8f5743a5da5a62e82b3f57a88a5f89",
+      "translation_sha256": "ecc7e7cecf1ef3503d3afd91cb48346c589c6d9e412c8f690786e5b5d460e1a9"
+    },
+    {
+      "id": "089-012",
+      "source_sha256": "6fbbb5488364a3fb8ad71054fe420bc3929fb3b1ace089877b086a132ddd4d5e",
+      "translation_sha256": "2c410d9f19126106f42e7b72c9147d7bcfc20bd86626ed93ddef0ef725abb954"
+    },
+    {
+      "id": "089-013",
+      "source_sha256": "c97606b40f942e948ca3bd5d19654062b2dcead9ec536a1646f58590d40db77d",
+      "translation_sha256": "d2d68f070f2e2941fdebdb35d9ca84aa0ead35e14e8d0b08da8def3852468838"
+    },
+    {
+      "id": "089-014",
+      "source_sha256": "c879932e87b5a964ef65d2d7f030ce6883349f8e990cdb8097c53be5607bd9ee",
+      "translation_sha256": "2b2392e5e6308baac814d93adc446bfb3ba1539fbcb4dcc9da05e7e67302aafc"
+    },
+    {
+      "id": "089-015",
+      "source_sha256": "5c33bcef6ed42651e761ff0131bddd4ff225419fdcf74aaef0f8ba31b6132842",
+      "translation_sha256": "65d80ea1d929c67259997ada3a26eb2808430bdf67a971e32e3e33acd7c8b249"
+    },
+    {
+      "id": "089-016",
+      "source_sha256": "0ecb75fd241c9d793b48820b4348c8cb89a7f4d3f315fa9964e104aa095ae546",
+      "translation_sha256": "f5b2dfa1056ce1458cdfcfebf4c9945a40362372cf26a3068f0c919ceaea27a3"
+    },
+    {
+      "id": "089-017",
+      "source_sha256": "6c82e59672c66abc2e090f347979d7cc0729264a3d42d2ca698c6fa8de03ac84",
+      "translation_sha256": "8d2a3c821a4bb2cabc682f8fb8f7fd1488d039389cc9c7a1fc5bad02d14e7ca6"
+    },
+    {
+      "id": "089-018",
+      "source_sha256": "6a1a432b409d628cdabf168ca575bc7681560c0a0e8669b338e968db51f23929",
+      "translation_sha256": "01d5aa8d7e1cd8438f48d02c6199d9efef8f517f6b6d3841af0b7dd582e998e8"
+    },
+    {
+      "id": "089-019",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "id": "089-020",
+      "source_sha256": "849a67dc7c299fc833eb77aa0184b84b5cdaeeb3afa9cb2a3c2cbc8d32731d55",
+      "translation_sha256": "e4fc151855af15960c60a43280efd4969fe93139545e94d635d422d17a61f05a"
+    }
+  ]
+}

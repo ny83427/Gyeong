@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "089",
+  "next_chapter": "090",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -1049,8 +1049,14 @@
       "id": "089",
       "source": "089-附录1-景教碑之一-大略.md",
       "source_sha256": "2234a97120677be9d8311429b0a8e5c344d1fd19a9bf2716f49b9cf76ab97a5c",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/089-부록1-경교비-첫째-개요.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/089-附录1-景教碑之一-大略.md",
+      "translation_sha256": "335b18e547de60a2d0a93eced85fc15a3ea0ddce4a331eb4777babc4784c9cb2",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/089.json"
     },
     {
       "id": "090",
