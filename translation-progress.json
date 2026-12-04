@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "003",
+  "next_chapter": "004",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -48,7 +48,13 @@
       "source": "003-卷01-章03-泰西封.md",
       "source_sha256": "747b1e68d672fab4065038cdc9626066d7bdf9ec90ef814baddc4eb532977fc6",
       "translation": "text/003-제3장-크테시폰.md",
-      "status": "existing_needs_source_review"
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/003-卷01-章03-泰西封.md",
+      "translation_sha256": "6a301a689320c9e769eff43c7735f4359a7d3839db0af84546f2e133e10bb8db",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/003.json"
     },
     {
       "id": "004",
