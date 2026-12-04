@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "098",
+  "next_chapter": "100",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -1166,8 +1166,14 @@
       "id": "098",
       "source": "098-附录10-唐宋蹴鞠.md",
       "source_sha256": "981d2462c91127b6b75c5969496206c9726a16144e72bd2285f7cfd1f423dde2",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/098-부록10-당송-축국-고찰.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/098-附录10-唐宋蹴鞠.md",
+      "translation_sha256": "ad6e8586d70b7a3cd3360cdd546a39819a8950b15d6ab2f9df584da0b0ac3f79",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/098.json"
     },
     {
       "id": "099",
