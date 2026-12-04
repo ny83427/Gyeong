@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "001",
+  "next_chapter": "002",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -22,7 +22,13 @@
       "source": "001-卷01-章01-出虚恭.md",
       "source_sha256": "d7c60fdc8fe23112bdf7c0262bd414388ca65cf8625b6dd71be4e9ef2696049e",
       "translation": "text/001-제1장-헛볼일.md",
-      "status": "existing_needs_source_review"
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/001-卷01-章01-出虚恭.md",
+      "translation_sha256": "d8ed59ee76541f487a2d14f5c3fd66e109c2ad65c775e5cbeb2e7683df69a1e8",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/001.json"
     },
     {
       "id": "002",
