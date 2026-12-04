@@ -1245,10 +1245,10 @@
       "100",
       "101"
     ],
-    "status": "reviewed_and_built",
+    "status": "reviewed_and_published",
     "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-    "publish_commit": null,
-    "pages_workflow": null,
+    "publish_commit": "0703dd926c977c48315109b65604ce4d107f0afc",
+    "pages_workflow": "https://github.com/ny83427/Gyeong/actions/runs/47351682197",
     "pages_url": "https://ny83427.github.io/Gyeong/101.html",
     "site_checks": {
       "chapter_pages": 100,
@@ -1267,7 +1267,13 @@
         "101"
       ],
       "index_main_count": "85 / 85",
-      "source_map_assets_linked": 8
+      "source_map_assets_linked": 8,
+      "pages_workflow_conclusion": "success",
+      "live_http_status": 200,
+      "live_index_main_count": "85 / 85",
+      "live_chapter": "101",
+      "live_title": "부록 12　지도 | 경(景)",
+      "live_source_map_assets_linked": 8
     },
     "remaining_translation": "102–104; then current-source review of 000–013, 042–044, 054, 086, 099 and all source-changed works",
     "later_review": [
