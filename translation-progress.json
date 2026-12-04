@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "091",
+  "next_chapter": "092",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -1075,8 +1075,14 @@
       "id": "091",
       "source": "091-附录3-景教碑之三-伊斯考.md",
       "source_sha256": "544c7bbc214aff58bfccabf803326a1149376aec2eaae977a8a37504da0de9ae",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/091-부록3-경교비-셋째-이사-고찰.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/091-附录3-景教碑之三-伊斯考.md",
+      "translation_sha256": "ed8e644967990619c31a3dd73eab1ecc408c90ac221c34f083b6e1e3e5aad684",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/091.json"
     },
     {
       "id": "092",
