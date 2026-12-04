@@ -1,5 +1,5 @@
 {
-  "status": "active",
+  "status": "released",
   "batch": [
     "000",
     "001",
@@ -14,5 +14,14 @@
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
   "checkpoint": "001",
   "next_chapter": "002",
-  "phase": "current_source_review"
+  "phase": "current_source_review",
+  "released_at": "2026-12-04T21:45:44Z",
+  "release_reason": "partial_checkpoint",
+  "resume_batch": [
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ]
 }
