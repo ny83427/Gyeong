@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "100",
+  "next_chapter": "101",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -1186,8 +1186,14 @@
       "id": "100",
       "source": "100-附录11-李之藻读景教碑书后.md",
       "source_sha256": "6a15950693262858ed465e1ae49f8375fc2b1a7a295ebbc02262d1911439d32c",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/100-부록11-이지조-독경교비서후.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/100-附录11-李之藻读景教碑书后.md",
+      "translation_sha256": "2028d2795922bd28be2c6584b86f2c653f36bf96f90ec7c1e96110a34c2d013d",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/100.json"
     },
     {
       "id": "101",
