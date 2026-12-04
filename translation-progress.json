@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "094",
+  "next_chapter": "095",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -1114,8 +1114,14 @@
       "id": "094",
       "source": "094-附录6-异端之名.md",
       "source_sha256": "25d5a3b15d3d6c0784b0cae78a0f93422478381a97607ec2293283912e9c7736",
-      "translation": null,
-      "status": "pending"
+      "translation": "text/094-부록6-이단이라는-이름.md",
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/094-附录6-异端之名.md",
+      "translation_sha256": "f7945974d2c6f2d62b680bc19383854e1ec8b28bd0a30fda6a5d3b5e998fa9d8",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/094.json"
     },
     {
       "id": "095",
