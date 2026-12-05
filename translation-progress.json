@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "004",
+  "next_chapter": "005",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -61,7 +61,13 @@
       "source": "004-卷01-章04-回马枪.md",
       "source_sha256": "ee762ea74d7c0c2d957cc39affb12b594a30e1947c0e521245ae7bd584697071",
       "translation": "text/004-제4장-회마창.md",
-      "status": "existing_needs_source_review"
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/004-卷01-章04-回马枪.md",
+      "translation_sha256": "6aca38178acebd48b81d79168e375f77ccda2d5130bccf3e1a91368f2eaee8ad",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/004.json"
     },
     {
       "id": "005",
