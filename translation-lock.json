@@ -8,8 +8,8 @@
   "started_at": "2026-12-05T01:38:41Z",
   "expires_at": "2026-12-05T05:38:41Z",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "checkpoint": "004",
-  "next_chapter": "005",
+  "checkpoint": "005",
+  "next_chapter": "006",
   "phase": "current_source_review",
   "run_scope": "finish review batch 000-006",
   "resume_batch": [

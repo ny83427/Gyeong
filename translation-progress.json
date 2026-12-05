@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "005",
+  "next_chapter": "006",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -74,7 +74,13 @@
       "source": "005-卷02-章05-井陉道.md",
       "source_sha256": "3f9d825c4928134edda221006485da136c1f4996b1384d06e5e34b63a6602208",
       "translation": "text/005-제5장-정형도.md",
-      "status": "existing_needs_source_review"
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/005-卷02-章05-井陉道.md",
+      "translation_sha256": "18b628d0c073ade09b8dc1fc32cf9e1cc900fd50e6433c4359b3a9b96e2b7eb1",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/005.json"
     },
     {
       "id": "006",
