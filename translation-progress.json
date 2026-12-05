@@ -1,7 +1,7 @@
 {
   "source_repository": "ny83427/jing",
   "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
-  "next_chapter": "006",
+  "next_chapter": "007",
   "scope": "All works in jing/正文: 000–086, every appendix (including later additions), and 099; translate textual content and preserve binary/media references without recreating assets",
   "chapters": [
     {
@@ -87,7 +87,13 @@
       "source": "006-卷02-章06-安息香.md",
       "source_sha256": "0b6dc41a7c190924687a7249ba9b1cc48adb14bdca6549a492c80e02d775968b",
       "translation": "text/006-제6장-안식향.md",
-      "status": "existing_needs_source_review"
+      "status": "reviewed",
+      "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+      "source_path": "正文/006-卷02-章06-安息香.md",
+      "translation_sha256": "1fd8b0789de0782f9da91c965a807fe6a1220c9f62251e716c9f3f3217a17106",
+      "coverage_checked": true,
+      "semantic_reviewed": true,
+      "review_record": "translation-reviews/006.json"
     },
     {
       "id": "007",
