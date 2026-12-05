@@ -1,21 +1,14 @@
 {
-  "status": "released",
+  "status": "active",
   "batch": [
-    "004",
-    "005",
-    "006"
+    "appendix-102",
+    "appendix-103"
   ],
-  "started_at": "2026-12-05T01:38:41Z",
-  "expires_at": "2026-12-05T05:38:41Z",
-  "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+  "started_at": "2026-12-05T05:39:08.413Z",
+  "expires_at": "2026-12-05T09:39:08.413Z",
+  "source_commit": "9d758c531ffd6806ebfe3d576318bceebdf152ce",
   "checkpoint": "006",
   "next_chapter": "007",
-  "phase": "current_source_review",
-  "run_scope": "finish review batch 000-006",
-  "resume_batch": [
-    "004",
-    "005",
-    "006"
-  ],
-  "released_at": "2026-12-05T01:53:52Z"
+  "phase": "repair_appendix_components",
+  "run_scope": "repair appendix 13/14 interactive components and validate deployment"
 }
