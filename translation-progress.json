@@ -1305,8 +1305,10 @@
       "005",
       "006"
     ],
-    "status": "reviewed_and_built",
+    "status": "reviewed_and_published",
     "source_commit": "e41a41828a080d0e2115a3d1c9413b7cb41f91f0",
+    "publish_commit": "b28fc7449587ecfd04fb1dc516cf2a1cede82b0a",
+    "pages_workflow": "https://github.com/ny83427/Gyeong/actions/runs/47464109942",
     "pages_url": "https://ny83427.github.io/Gyeong/006.html",
     "site_checks": {
       "chapter_pages": 103,
@@ -1323,7 +1325,15 @@
         "006",
         "007"
       ],
-      "index_main_count": "85 / 85"
+      "index_main_count": "85 / 85",
+      "pages_workflow_conclusion": "success",
+      "live_http_status": 200,
+      "live_index_main_count": "85 / 85",
+      "live_chapter": "006",
+      "live_title": "제6장　안식향 | 경(景)",
+      "live_previous_chapter": "005.html",
+      "live_next_chapter": "007.html",
+      "live_contents_link": "index.html#contents"
     },
     "remaining_translation": "Current-source review of 007–013, 042–044, 054, 086, 099, source-changed 048, 061 and 073, and any later source changes",
     "later_review": [

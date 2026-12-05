@@ -1,5 +1,5 @@
 {
-  "status": "publishing",
+  "status": "released",
   "batch": [
     "004",
     "005",
@@ -16,5 +16,6 @@
     "004",
     "005",
     "006"
-  ]
+  ],
+  "released_at": "2026-12-05T01:53:52Z"
 }
